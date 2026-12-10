@@ -1,5 +1,5 @@
 {
-  "TITLE": "ابسكيل",
+  "TITLE": "图昇",
   "INTRO": "مقدمة لسحابة ابسكيل",
   "HEADER": {
     "GITHUB_BUTTON_TITLE": "اعطني نجمة على github",
@@ -13,7 +13,9 @@
   },
   "SETTINGS": {
     "TITLE": "الاعدادات",
-    "CHANGE_LANGUAGE": { "TITLE": "تغيير اللغة" },
+    "CHANGE_LANGUAGE": {
+      "TITLE": "تغيير اللغة"
+    },
     "IMAGE_COMPRESSION": {
       "TITLE": "اختزال الصورة",
       "DESCRIPTION": "صيغة png , ربما لن تؤثر على حجم الملف بشكل كبير و عملية الضغط القوية قد يؤثر على الاداء, JPG و WEBP صيغ تفقد جودتها"
@@ -99,7 +101,7 @@
     },
     "SUPPORT": {
       "TITLE": "هل لديك اي مشكلة ؟",
-      "DOCS_BUTTON_TITLE": "🙏 احصل على مساعدة",
+      "DOCS_BUTTON_TITLE": "💬 加入交流群",
       "EMAIL_BUTTON_TITLE": "📧 بريد الكتروني للمطور"
     },
     "TTA_MODE": {
@@ -108,6 +110,17 @@
     },
     "SYSTEM_INFO": {
       "TITLE": "معلومات النظام"
+    },
+    "GROUP_SUPPORT": "Support",
+    "GROUP_APPEARANCE": "Appearance",
+    "GROUP_IMAGE": "Image Processing",
+    "GROUP_OUTPUT": "Output Behavior",
+    "GROUP_ADVANCED": "Advanced",
+    "GROUP_ABOUT": "About",
+    "SOURCE_CODE": {
+      "TITLE": "License & Source Code",
+      "DESCRIPTION": "This app is open-sourced under AGPL-3.0. You can obtain the full corresponding source code for free.",
+      "LINK": "Get Source Code"
     }
   },
   "APP": {
@@ -156,6 +169,22 @@
         "high-fidelity-4x": {
           "NAME": "دقة عالية",
           "DESCRIPTION": "لكل انواع الصور مع التركيز على واقعية التفاصيل و نعومة الاكساء"
+        },
+        "4xHFA2k": {
+          "NAME": "Anime Enhance 4x",
+          "DESCRIPTION": "High-quality anime/illustration model by Phhofm. Crisp lines and clean colors — the best choice for 2D artwork."
+        },
+        "4xLSDIRCompactC3": {
+          "NAME": "Photo Fast 4x",
+          "DESCRIPTION": "Lightweight Compact architecture, several times faster than regular models. Great for quick real-photo enhancement."
+        },
+        "RealESRGAN_General_x4_v3": {
+          "NAME": "General Fast 4x",
+          "DESCRIPTION": "Official lightweight Real-ESRGAN model. Small and fast — a solid balanced choice for everyday images."
+        },
+        "realesr-animevideov3-x4": {
+          "NAME": "Anime Ultrafast 4x",
+          "DESCRIPTION": "Official Real-ESRGAN anime model (trained on animation frames). Ultra small and fast — ideal for anime images."
         }
       }
     },
@@ -222,6 +251,21 @@
     },
     "DIALOG_BOX": {
       "CLOSE": "أغلاق"
+    },
+    "VIDEO": {
+      "TAB_TITLE": "Video",
+      "EMPTY_DESC": "Choose or drop an MP4, MKV or WEBM video, then click the button on the left to start.",
+      "SELECT_TITLE": "Select Video",
+      "SELECT_BUTTON": "Select Video File",
+      "MODEL_TITLE": "Select Model",
+      "OUTPUT_TITLE": "Select Output Folder",
+      "OUTPUT_BUTTON": "Select Output Folder",
+      "START_TITLE": "Enhance Video",
+      "START_BUTTON": "Enhance Video",
+      "CANCEL_BUTTON": "Cancel Processing",
+      "MODE_COMPLETE": "Complete mode: watch after full processing",
+      "MODE_LIVE": "Live preview: watch frames while processing",
+      "LIVE_HINT": "Live preview of enhanced frames (output video will appear when done)"
     }
   },
   "ERRORS": {
@@ -266,8 +310,8 @@
       "TITLE": "خطأ في نسخ البيانات الوصفية",
       "DESCRIPTION": "تعذر نسخ البيانات الوصفية من الصورة الأصلية إلى الصورة المُنشأة. ({data})"
     },
-    "OPEN_DOCS_TITLE": "افتح التوثيقات",
-    "OPEN_DOCS_BUTTON_TITLE": "استكشاف خطأ"
+    "OPEN_DOCS_TITLE": "加入交流群反馈问题",
+    "OPEN_DOCS_BUTTON_TITLE": "💬 进群求助"
   },
   "WARNING": {
     "GENERIC_WARNING": {
@@ -311,5 +355,3 @@
     }
   }
 }
-
-

@@ -139,7 +139,7 @@ const batchUpscayl = async (event, payload: BatchUpscaylPayload) => {
         outputFolderPath,
       );
       if (!encounteredError) {
-        showNotification("Upscayled", "Images upscayled successfully!");
+        showNotification("图昇", "图片批量增强完成！");
       } else {
         showNotification(
           "Upscayled",

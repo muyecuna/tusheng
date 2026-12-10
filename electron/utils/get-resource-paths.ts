@@ -21,4 +21,21 @@ const modelsPath = isDev
   ? resolve(join(appRootDir, "resources", "models"))
   : resolve(join(dirname(appRootDir), "models"));
 
-export { execPath, modelsPath };
+/**
+ * ffmpeg 随包分发（ffmpeg-static）：
+ * dev 环境在 node_modules，打包后在 resources/app.asar.unpacked
+ * （dirname(appRootDir) 打包后即 resources 目录，与 modelsPath 同构）
+ */
+const ffmpegPath = isDev
+  ? resolve(join(appRootDir, "node_modules", "ffmpeg-static", "ffmpeg.exe"))
+  : resolve(
+      join(
+        dirname(appRootDir),
+        "app.asar.unpacked",
+        "node_modules",
+        "ffmpeg-static",
+        "ffmpeg.exe",
+      ),
+    );
+
+export { execPath, modelsPath, ffmpegPath };

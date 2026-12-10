@@ -4,10 +4,14 @@ import { useState, useMemo, useEffect } from "react";
 import { ELECTRON_COMMANDS } from "@common/electron-commands";
 import { useAtom, useAtomValue } from "jotai";
 import {
+  appTabAtom,
   batchModeAtom,
   lensSizeAtom,
   savedOutputPathAtom,
   progressAtom,
+  videoModeAtom,
+  videoPathAtom,
+  upscaledVideoPathAtom,
   viewTypeAtom,
   rememberOutputFolderAtom,
 } from "../../atoms/user-settings-atom";
@@ -18,6 +22,7 @@ import { FEATURE_FLAGS } from "@common/feature-flags";
 import { ImageFormat, VALID_IMAGE_FORMATS } from "@/lib/valid-formats";
 import ProgressBar from "./progress-bar";
 import InstructionsCard from "./instructions-card";
+import VideoFramePreview from "./video-frame-preview";
 import MoreOptionsDrawer from "./more-options-drawer";
 import useUpscaylVersion from "../hooks/use-upscayl-version";
 import MacTitlebarDragRegion from "./mac-titlebar-drag-region";
@@ -65,6 +70,10 @@ const MainContent = ({
 
   const [outputPath, setOutputPath] = useAtom(savedOutputPathAtom);
   const progress = useAtomValue(progressAtom);
+  const appTab = useAtomValue(appTabAtom);
+  const videoPath = useAtomValue(videoPathAtom);
+  const upscaledVideoPath = useAtomValue(upscaledVideoPathAtom);
+  const videoMode = useAtomValue(videoModeAtom);
   const batchMode = useAtomValue(batchModeAtom);
 
   const viewType = useAtomValue(viewTypeAtom);
@@ -278,7 +287,13 @@ const MainContent = ({
 
       {progress.length > 0 &&
         upscaledImagePath.length === 0 &&
-        upscaledBatchFolderPath.length === 0 && (
+        upscaledBatchFolderPath.length === 0 &&
+        // 视频 live 模式：进度显示在帧浏览器控制卡内，不用覆盖式浮层
+        !(
+          appTab === 1 &&
+          videoMode === "live" &&
+          videoPath.length > 0
+        ) && (
           <ProgressBar
             batchMode={batchMode}
             progress={progress}
@@ -287,8 +302,58 @@ const MainContent = ({
           />
         )}
 
+      {/* VIDEO MODE: LIVE PREVIEW — 已生成帧浏览器 */}
+      {appTab === 1 &&
+        videoMode === "live" &&
+        progress.length > 0 &&
+        upscaledVideoPath.length === 0 &&
+        videoPath.length > 0 && <VideoFramePreview />}
+
+      {/* VIDEO MODE: PREVIEW SELECTED VIDEO（处理中隐藏，live 显示帧浏览器 / complete 只显示进度条） */}
+      {appTab === 1 &&
+        videoPath.length > 0 &&
+        upscaledVideoPath.length === 0 &&
+        progress.length === 0 && (
+          <video
+            src={
+              "file:///" +
+              videoPath
+                .replace(/\\/g, "/")
+                .split("/")
+                .map(encodeURIComponent)
+                .join("/")
+            }
+            controls
+            className="max-h-[85%] max-w-[85%] rounded-btn shadow-lg"
+          />
+        )}
+
+      {/* VIDEO MODE: PREVIEW UPSCAYLED VIDEO */}
+      {appTab === 1 && upscaledVideoPath.length > 0 && (
+        <video
+          src={
+            "file:///" +
+            upscaledVideoPath
+              .replace(/\\/g, "/")
+              .split("/")
+              .map(encodeURIComponent)
+              .join("/")
+          }
+          controls
+          className="max-h-[85%] max-w-[85%] rounded-btn shadow-lg"
+        />
+      )}
+
       {/* DEFAULT PANE INFO */}
-      {showInformationCard && (
+      {appTab === 1 &&
+        videoPath.length === 0 &&
+        upscaledVideoPath.length === 0 &&
+        showInformationCard && (
+          <p className="select-none rounded-btn bg-base-100 px-6 py-4 text-center text-sm text-base-content/60 shadow-lg">
+            {t("APP.VIDEO.EMPTY_DESC")}
+          </p>
+        )}
+      {appTab !== 1 && showInformationCard && (
         <InstructionsCard version={version} batchMode={batchMode} />
       )}
 
@@ -322,7 +387,7 @@ const MainContent = ({
             {t("APP.PROGRESS.BATCH.DONE_TITLE")}
           </p>
           <button
-            className="bg-gradient-blue btn btn-primary rounded-btn p-3 font-medium text-white/90 transition-colors"
+            className="btn btn-primary rounded-btn p-3 font-medium transition-colors"
             onClick={openFolderHandler}
           >
             {t("APP.PROGRESS.BATCH.OPEN_UPSCAYLED_FOLDER_TITLE")}

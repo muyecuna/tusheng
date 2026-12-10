@@ -1,8 +1,7 @@
 import { newsAtom, showNewsModalAtom } from "@/atoms/news-atom";
 import { translationAtom } from "@/atoms/translations-atom";
-import matter, { GrayMatterFile } from "gray-matter";
 import { useAtom, useAtomValue } from "jotai";
-import React, { useEffect } from "react";
+import React from "react";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
@@ -12,45 +11,8 @@ export const NewsModal = () => {
   const [news, setNews] = useAtom(newsAtom);
   const [showNewsModal, setShowNewsModal] = useAtom(showNewsModalAtom);
 
-  useEffect(() => {
-    // TODO: ADD AN ABOUT TAB
-    if (window && window.navigator.onLine === false) return;
-    try {
-      fetch("https://raw.githubusercontent.com/upscayl/upscayl/main/news.md", {
-        cache: "no-cache",
-      })
-        .then((res) => {
-          return res.text();
-        })
-        .then((result) => {
-          const newsData = result;
-          if (!newsData) {
-            console.log("📰 Could not fetch news data");
-            return;
-          }
-          const markdownData = matter(newsData);
-          if (!markdownData) return;
-          if (markdownData && markdownData.data.dontShow) {
-            return;
-          }
-          if (
-            markdownData &&
-            news &&
-            markdownData?.data?.version === news?.data?.version
-          ) {
-            console.log("📰 News is up to date");
-            if (showNewsModal === false) {
-              setShowNewsModal(false);
-            }
-          } else if (markdownData) {
-            setNews(matter(newsData));
-            setShowNewsModal(true);
-          }
-        });
-    } catch (error) {
-      console.log("Could not fetch Upscayl News");
-    }
-  }, [news]);
+  // 上游新闻拉取已禁用（图昇二改版）：不再从上游仓库拉取 news.md，
+  // 组件仅保留关闭弹窗的兜底外壳，news 无来源时按钮与弹窗均不会出现。
 
   return (
     <dialog className={`modal ${showNewsModal && "modal-open"}`}>

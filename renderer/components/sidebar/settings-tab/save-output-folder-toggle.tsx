@@ -21,7 +21,9 @@ export function SaveOutputFolderToggle() {
         {t("SETTINGS.SAVE_OUTPUT_FOLDER.DESCRIPTION")}
       </p>
 
-      <p className="font-mono text-sm">{outputPath}</p>
+      <p className="break-all font-mono text-xs text-base-content/70">
+        {outputPath}
+      </p>
       <input
         type="checkbox"
         className="toggle"

@@ -1,13 +1,15 @@
 "use client";
 import { useState, useEffect } from "react";
 import { ELECTRON_COMMANDS } from "@common/electron-commands";
-import { useAtomValue, useSetAtom } from "jotai";
+import { useAtomValue, useSetAtom, useAtom, getDefaultStore } from "jotai";
 import { customModelIdsAtom } from "../atoms/models-list-atom";
 import {
+  appTabAtom,
   batchModeAtom,
   savedOutputPathAtom,
   progressAtom,
   rememberOutputFolderAtom,
+  upscaledVideoPathAtom,
   userStatsAtom,
 } from "../atoms/user-settings-atom";
 import useLogger from "../components/hooks/use-logger";
@@ -19,6 +21,7 @@ import Sidebar from "@/components/sidebar";
 import MainContent from "@/components/main-content";
 import getDirectoryFromPath from "@common/get-directory-from-path";
 import { FEATURE_FLAGS } from "@common/feature-flags";
+import { SUPPORT_GROUP_URL } from "@common/support-config";
 import { ImageFormat, VALID_IMAGE_FORMATS } from "@/lib/valid-formats";
 import { initCustomModels } from "@/components/hooks/use-custom-models";
 import { OnboardingDialog } from "@/components/main-content/onboarding-dialog";
@@ -35,6 +38,7 @@ const Home = () => {
   const [isLoading, setIsLoading] = useState(true);
   const [imagePath, setImagePath] = useState("");
   const [upscaledImagePath, setUpscaledImagePath] = useState("");
+  const setUpscaledVideoPath = useSetAtom(upscaledVideoPathAtom);
   const [dimensions, setDimensions] = useState({
     width: null,
     height: null,
@@ -117,7 +121,7 @@ const Home = () => {
               >
                 {t("ERRORS.COPY_ERROR.TITLE")}
               </ToastAction>
-              <a href="https://docs.upscayl.org/" target="_blank">
+              <a href={SUPPORT_GROUP_URL} target="_blank">
                 <ToastAction altText={t("ERRORS.OPEN_DOCS_TITLE")}>
                   {t("ERRORS.OPEN_DOCS_BUTTON_TITLE")}
                 </ToastAction>
@@ -141,7 +145,7 @@ const Home = () => {
               >
                 {t("ERRORS.COPY_ERROR.TITLE")}
               </ToastAction>
-              <a href="https://docs.upscayl.org/" target="_blank">
+              <a href={SUPPORT_GROUP_URL} target="_blank">
                 <ToastAction altText={t("ERRORS.OPEN_DOCS_TITLE")}>
                   {t("ERRORS.OPEN_DOCS_BUTTON_TITLE")}
                 </ToastAction>
@@ -243,6 +247,12 @@ const Home = () => {
     // UPSCAYL DONE
     window.electron.on(ELECTRON_COMMANDS.UPSCAYL_DONE, (_, data: string) => {
       setProgress("");
+      // 视频处理完成时走视频预览路径，不进图片显示逻辑
+      if (getDefaultStore().get(appTabAtom) === 1) {
+        setUpscaledVideoPath(data);
+        logit("💯 UPSCAYL_DONE (video): ", data);
+        return;
+      }
       setUpscaledImagePath(data);
       setUserStats((prev) => ({
         ...prev,

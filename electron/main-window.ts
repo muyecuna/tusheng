@@ -5,7 +5,6 @@ import { ELECTRON_COMMANDS } from "../common/electron-commands";
 import { fetchLocalStorage } from "./utils/config-variables";
 import electronIsDev from "electron-is-dev";
 import { format } from "url";
-import { autoUpdater } from "electron-updater";
 
 let mainWindow: BrowserWindow | undefined;
 
@@ -20,7 +19,7 @@ const createMainWindow = () => {
     minHeight: 500,
     minWidth: 600,
     show: false,
-    backgroundColor: "#171717",
+    backgroundColor: "#f4f4f6",
     webPreferences: {
       nodeIntegration: true,
       nodeIntegrationInWorker: true,
@@ -52,22 +51,8 @@ const createMainWindow = () => {
 
   fetchLocalStorage();
 
-  if (!electronIsDev) {
-    console.log("🚀 Checking for updates");
-    mainWindow.webContents
-      .executeJavaScript('localStorage.getItem("autoUpdate");', true)
-      .then((lastSaved: string | null) => {
-        if (
-          lastSaved === null ||
-          lastSaved === undefined ||
-          lastSaved === "true"
-        ) {
-          autoUpdater.checkForUpdates();
-        } else {
-          console.log("🚀 Auto Update is disabled");
-        }
-      });
-  }
+  // 自动更新已禁用：二改版不向上游 releases 检查更新
+  void electronIsDev;
 
   mainWindow.webContents.send(ELECTRON_COMMANDS.OS, getPlatform());
 

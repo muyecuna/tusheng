@@ -12,6 +12,11 @@ contextBridge.exposeInMainWorld("electron", {
     ipcRenderer.on(command, (event, args) => {
       func(event, args);
     }),
+  removeListeners: (commands: string | string[]) => {
+    (Array.isArray(commands) ? commands : [commands]).forEach((c) =>
+      ipcRenderer.removeAllListeners(c),
+    );
+  },
   invoke: (command: string, payload: any) =>
     ipcRenderer.invoke(command, payload),
   platform: getPlatform(),

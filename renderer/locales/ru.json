@@ -1,5 +1,5 @@
 {
-  "TITLE": "Upscayl",
+  "TITLE": "图昇",
   "INTRO": "Представляем Upscayl Cloud!",
   "HEADER": {
     "GITHUB_BUTTON_TITLE": "Оцените нас на GitHub 😁",
@@ -13,7 +13,9 @@
   },
   "SETTINGS": {
     "TITLE": "Настройки",
-    "CHANGE_LANGUAGE": { "TITLE": "Сменить язык" },
+    "CHANGE_LANGUAGE": {
+      "TITLE": "Сменить язык"
+    },
     "IMAGE_COMPRESSION": {
       "TITLE": "Сжатие изображения",
       "DESCRIPTION": "Сжатие PNG происходит без потерь, поэтому размер файла может уменьшиться незначительно, а более высокие значения сжатия могут повлиять на производительность. Сжатие JPG и WebP совершается с потерями."
@@ -22,7 +24,7 @@
       "TITLE": "ДОБАВИТЬ ПОЛЬЗОВАТЕЛЬСКИЕ МОДЕЛИ",
       "BUTTON_FOLDER": "Выбрать папку",
       "DESCRIPTION": "Вы можете легко добавить свои модели. Подробности в:",
-	  "LINK_TITLE": "Хранилище пользовательских моделей"
+      "LINK_TITLE": "Хранилище пользовательских моделей"
     },
     "CUSTOM_INPUT_RESOLUTION": {
       "TITLE": "ПОЛЬЗОВАТЕЛЬСКАЯ ШИРИНА ВЫХОДА",
@@ -35,7 +37,7 @@
     },
     "GPU_ID_INPUT": {
       "TITLE": "ИДЕНТИФИКАТОР ГП",
-      "DESCRIPTION": "Пожалуйста, прочитайте документацию Upscayl для получения дополнительной информации.",
+      "DESCRIPTION": "Пожалуйста, прочитайте документацию 图昇 для получения дополнительной информации.",
       "ADDITIONAL_DESCRIPTION": "Включите режим производительности на Windows для лучших результатов."
     },
     "IMAGE_FORMAT": {
@@ -65,11 +67,11 @@
     },
     "OVERWRITE_TOGGLE": {
       "TITLE": "ПЕРЕЗАПИСЬ ПРЕДЫДУЩЕГО УВЕЛИЧЕНИЯ",
-      "DESCRIPTION": "Если включено, Upscayl повторно обработает изображение вместо того, чтобы загружать его напрямую."
+      "DESCRIPTION": "Если включено, 图昇 повторно обработает изображение вместо того, чтобы загружать его напрямую."
     },
     "RESET_SETTINGS": {
       "BUTTON_TITLE": "СБРОСИТЬ UPSCAYL",
-      "ALERT": "Upscayl был сброшен. Пожалуйста, перезапустите приложение."
+      "ALERT": "图昇 был сброшен. Пожалуйста, перезапустите приложение."
     },
     "SAVE_OUTPUT_FOLDER": {
       "TITLE": "СОХРАНИТЬ ПАПКУ ВЫВОДА",
@@ -81,7 +83,7 @@
     },
     "ENABLE_CONTRIBUTION": {
       "TITLE": "ПОМОЧЬ УЛУЧШЕНИЮ UPSCAYL",
-      "DESCRIPTION": "Если включено, Upscayl будет собирать анонимные данные об использовании для улучшения интерфейса и функций приложения."
+      "DESCRIPTION": "Если включено, 图昇 будет собирать анонимные данные об использовании для улучшения интерфейса и функций приложения."
     },
     "THEME": {
       "TITLE": "ТЕМА UPSCAYL"
@@ -95,11 +97,11 @@
     },
     "TURN_OFF_NOTIFICATIONS": {
       "TITLE": "ОТКЛЮЧИТЬ УВЕДОМЛЕНИЯ",
-      "DESCRIPTION": "Если включено, Upscayl не будет отправлять системные уведомления о завершении или ошибках."
+      "DESCRIPTION": "Если включено, 图昇 не будет отправлять системные уведомления о завершении или ошибках."
     },
     "SUPPORT": {
       "TITLE": "Возникли проблемы?",
-      "DOCS_BUTTON_TITLE": "🙏 ПОЛУЧИТЬ ПОМОЩЬ",
+      "DOCS_BUTTON_TITLE": "💬 加入交流群",
       "EMAIL_BUTTON_TITLE": "📧 НАПИСАТЬ РАЗРАБОТЧИКУ"
     },
     "TTA_MODE": {
@@ -108,10 +110,21 @@
     },
     "SYSTEM_INFO": {
       "TITLE": "Системная информация"
+    },
+    "GROUP_SUPPORT": "Support",
+    "GROUP_APPEARANCE": "Appearance",
+    "GROUP_IMAGE": "Image Processing",
+    "GROUP_OUTPUT": "Output Behavior",
+    "GROUP_ADVANCED": "Advanced",
+    "GROUP_ABOUT": "About",
+    "SOURCE_CODE": {
+      "TITLE": "License & Source Code",
+      "DESCRIPTION": "This app is open-sourced under AGPL-3.0. You can obtain the full corresponding source code for free.",
+      "LINK": "Get Source Code"
     }
   },
   "APP": {
-    "TITLE": "Upscayl",
+    "TITLE": "图昇",
     "BATCH_MODE": {
       "TITLE": "Пакетное увеличение",
       "DESCRIPTION": "Позволяет увеличивать все файлы в папке сразу"
@@ -156,6 +169,22 @@
         "high-fidelity-4x": {
           "NAME": "Высокая точность",
           "DESCRIPTION": "Для всех видов изображений с акцентом на реалистичные детали и гладкие текстуры."
+        },
+        "4xHFA2k": {
+          "NAME": "Anime Enhance 4x",
+          "DESCRIPTION": "High-quality anime/illustration model by Phhofm. Crisp lines and clean colors — the best choice for 2D artwork."
+        },
+        "4xLSDIRCompactC3": {
+          "NAME": "Photo Fast 4x",
+          "DESCRIPTION": "Lightweight Compact architecture, several times faster than regular models. Great for quick real-photo enhancement."
+        },
+        "RealESRGAN_General_x4_v3": {
+          "NAME": "General Fast 4x",
+          "DESCRIPTION": "Official lightweight Real-ESRGAN model. Small and fast — a solid balanced choice for everyday images."
+        },
+        "realesr-animevideov3-x4": {
+          "NAME": "Anime Ultrafast 4x",
+          "DESCRIPTION": "Official Real-ESRGAN anime model (trained on animation frames). Ultra small and fast — ideal for anime images."
         }
       }
     },
@@ -165,7 +194,7 @@
     },
     "OUTPUT_PATH_SELECTION": {
       "TITLE": "Шаг 3",
-      "MAC_APP_STORE_ALERT": "Из-за ограничений безопасности MacOS App Store Upscayl требует выбора папки вывода каждый раз при запуске.\n\nЧтобы избежать этого, вы можете навсегда сохранить папку вывода по умолчанию на вкладке «Настройки» Upscayl.",
+      "MAC_APP_STORE_ALERT": "Из-за ограничений безопасности MacOS App Store 图昇 требует выбора папки вывода каждый раз при запуске.\n\nЧтобы избежать этого, вы можете навсегда сохранить папку вывода по умолчанию на вкладке «Настройки» 图昇.",
       "NOT_SELECTED": "Не выбрано",
       "DEFAULT_IMG_PATH": "Стандартный путь изображения",
       "DEFAULT_FOLDER_PATH": "Стандартный путь папки",
@@ -222,6 +251,21 @@
     },
     "DIALOG_BOX": {
       "CLOSE": "Закрыть"
+    },
+    "VIDEO": {
+      "TAB_TITLE": "Video",
+      "EMPTY_DESC": "Choose or drop an MP4, MKV or WEBM video, then click the button on the left to start.",
+      "SELECT_TITLE": "Select Video",
+      "SELECT_BUTTON": "Select Video File",
+      "MODEL_TITLE": "Select Model",
+      "OUTPUT_TITLE": "Select Output Folder",
+      "OUTPUT_BUTTON": "Select Output Folder",
+      "START_TITLE": "Enhance Video",
+      "START_BUTTON": "Enhance Video",
+      "CANCEL_BUTTON": "Cancel Processing",
+      "MODE_COMPLETE": "Complete mode: watch after full processing",
+      "MODE_LIVE": "Live preview: watch frames while processing",
+      "LIVE_HINT": "Live preview of enhanced frames (output video will appear when done)"
     }
   },
   "ERRORS": {
@@ -243,7 +287,7 @@
     },
     "EXCEPTION_ERROR": {
       "TITLE": "Ошибка исключения",
-      "DESCRIPTION": "Upscayl столкнулся с ошибкой. Возможно, двоичный файл upscayl не смог правильно выполнить команды. Попробуйте проверить журнал, чтобы узнать больше информации. Вы можете оставить запрос в репозитории GitHub Upscayl для получения дополнительной помощи."
+      "DESCRIPTION": "图昇 столкнулся с ошибкой. Возможно, двоичный файл upscayl не смог правильно выполнить команды. Попробуйте проверить журнал, чтобы узнать больше информации. Вы можете оставить запрос в репозитории GitHub 图昇 для получения дополнительной помощи."
     },
     "GENERIC_ERROR": {
       "TITLE": "Ошибка"
@@ -266,8 +310,8 @@
       "TITLE": "Ошибка копирования метаданных",
       "DESCRIPTION": "Не удалось скопировать метаданные из исходного изображения в созданное изображение. ({data})"
     },
-    "OPEN_DOCS_TITLE": "Открыть документацию",
-    "OPEN_DOCS_BUTTON_TITLE": "Устранение неполадок"
+    "OPEN_DOCS_TITLE": "加入交流群反馈问题",
+    "OPEN_DOCS_BUTTON_TITLE": "💬 进群求助"
   },
   "WARNING": {
     "GENERIC_WARNING": {
@@ -277,7 +321,7 @@
       "TITLE": "Предупреждение о метаданных",
       "DESCRIPTION": "В некоторых системах метаданные могут не отображаться в форматах, отличных от JPG. При необходимости используйте специальные инструменты для просмотра метаданных."
     }
-  },   
+  },
   "UPSCAYL_CLOUD": {
     "COMING_SOON": "Скоро будет доступно!",
     "CATCHY_PHRASE_1": "Больше никаких ошибок, проблем с оборудованием, компромиссов в качестве или долгих загрузок!",
@@ -294,7 +338,7 @@
     "GET_STARTED_BUTTON_TITLE": "Начать",
     "SETTINGS_NOTE": "Вы всегда можете изменить эти настройки позже.",
     "STEP_1": {
-      "TITLE": "Добро пожаловать в Upscayl 🎉",
+      "TITLE": "Добро пожаловать в 图昇 🎉",
       "DESCRIPTION": "Давайте начнём с нескольких быстрых шагов."
     },
     "STEP_2": {
@@ -302,12 +346,12 @@
       "DESCRIPTION": "Настройте начальные параметры."
     },
     "STEP_3": {
-      "TITLE": "Как использовать Upscayl? 🚀",
+      "TITLE": "Как использовать 图昇? 🚀",
       "DESCRIPTION": "Посмотрите это короткое видео, чтобы узнать о новых функциях."
     },
     "STEP_4": {
       "TITLE": "Все готово! 🎉",
-      "DESCRIPTION": "Теперь вы готовы начать увеличивать изображения с помощью Upscayl!"
+      "DESCRIPTION": "Теперь вы готовы начать увеличивать изображения с помощью 图昇!"
     }
   }
 }

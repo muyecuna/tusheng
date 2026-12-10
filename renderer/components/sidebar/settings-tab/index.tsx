@@ -5,7 +5,6 @@ import { CustomModelsFolderSelect } from "./select-custom-models-folder";
 import { LogArea } from "./log-area";
 import { SelectImageScale } from "./select-image-scale";
 import { SelectImageFormat } from "./select-image-format";
-import { DonateButton } from "./donate-button";
 import React, { useState } from "react";
 import { useAtom, useAtomValue } from "jotai";
 import { customModelsPathAtom, scaleAtom } from "@/atoms/user-settings-atom";
@@ -14,6 +13,7 @@ import OverwriteToggle from "./overwrite-toggle";
 import { UpscaylCloudModal } from "@/components/upscayl-cloud-modal";
 import { ResetSettingsButton } from "./reset-settings-button";
 import { FEATURE_FLAGS } from "@common/feature-flags";
+import { SUPPORT_GROUP_URL } from "@common/support-config";
 import TurnOffNotificationsToggle from "./turn-off-notifications-toggle";
 import { cn } from "@/lib/utils";
 import { InputCustomResolution } from "./input-custom-resolution";
@@ -21,11 +21,10 @@ import { InputTileSize } from "./input-tile-size";
 import LanguageSwitcher from "./language-switcher";
 import { translationAtom } from "@/atoms/translations-atom";
 import { ImageFormat } from "@/lib/valid-formats";
-import EnableContributionToggle from "./enable-contributions-toggle";
-import AutoUpdateToggle from "./auto-update-toggle";
 import TTAModeToggle from "./tta-mode-toggle";
 import SystemInfo from "./system-info";
 import CopyMetadataToggle from "./copy-metadata-toggle";
+import { SourceCodeLink } from "./source-code-link";
 
 interface IProps {
   batchMode: boolean;
@@ -103,10 +102,6 @@ function SettingsTab({
     }
   };
 
-  const upscaylVersion = navigator?.userAgent?.match(
-    /Upscayl\/([\d\.]+\d+)/,
-  )[1];
-
   function disableScrolling() {
     if (timeoutId !== null) {
       clearTimeout(timeoutId);
@@ -127,10 +122,16 @@ function SettingsTab({
     setEnableScrollbar(true);
   }
 
+  // 设置卡片通用规格（与升图页步骤卡片一致）
+  const card =
+    "rounded-btn border border-base-300 bg-base-100 p-4 flex flex-col gap-4";
+  const groupTitle =
+    "text-xs font-bold uppercase tracking-wide text-base-content/50";
+
   return (
     <div
       className={cn(
-        "animate-step-in animate z-50 flex h-screen flex-col gap-7 overflow-y-auto overflow-x-hidden p-5",
+        "animate-step-in animate z-50 flex h-screen flex-col gap-3 overflow-y-auto overflow-x-hidden p-4",
         enableScrollbar ? "" : "hide-scrollbar",
       )}
       onScroll={() => {
@@ -140,84 +141,82 @@ function SettingsTab({
         enableScrolling();
       }}
     >
-      <div className="flex flex-col gap-2 text-sm font-medium uppercase">
-        <p>{t("SETTINGS.SUPPORT.TITLE")}</p>
+      {/* SUPPORT */}
+      <div className={card}>
+        <p className={groupTitle}>{t("SETTINGS.GROUP_SUPPORT")}</p>
         <a
-          className="btn btn-primary"
-          href="https://docs.upscayl.org/"
+          className="btn btn-primary w-full"
+          href={SUPPORT_GROUP_URL}
           target="_blank"
         >
           {t("SETTINGS.SUPPORT.DOCS_BUTTON_TITLE")}
         </a>
-        {FEATURE_FLAGS.APP_STORE_BUILD && (
-          <button
-            className="btn btn-primary"
-            onClick={async () => {
-              const systemInfo = await window.electron.getSystemInfo();
-              const appVersion = await window.electron.getAppVersion();
-              const mailToUrl = `mailto:support@upscayl.org?subject=Upscayl%20Issue%3A%20%3CWRITE%20HERE%3E&body=Hi%20Nayam!%0AI'm%20having%20an%20issue%20with%20Upscayl%20${appVersion}%0A%0A%3CPLEASE%20DESCRIBE%20ISSUE%20HERE%3E%0A%0A---%0ALOGS%3A%0A${logData.join("\n")}%0A%0ADEVICE%20DETAILS%3A%20${JSON.stringify(systemInfo)}`;
-              window.open(mailToUrl, "_blank");
-            }}
-          >
-            {t("SETTINGS.SUPPORT.EMAIL_BUTTON_TITLE")}
-          </button>
-        )}
-        {!FEATURE_FLAGS.APP_STORE_BUILD && <DonateButton />}
       </div>
 
+      {/* APPEARANCE */}
+      <div className={card}>
+        <p className={groupTitle}>{t("SETTINGS.GROUP_APPEARANCE")}</p>
+        <SelectTheme hideLabel />
+        <LanguageSwitcher hideLabel />
+      </div>
+
+      {/* IMAGE PROCESSING */}
+      <div className={card}>
+        <p className={groupTitle}>{t("SETTINGS.GROUP_IMAGE")}</p>
+        <SelectImageFormat
+          batchMode={batchMode}
+          saveImageAs={saveImageAs}
+          setExportType={setExportType}
+        />
+
+        {/* COPY METADATA TOGGLE */}
+        <CopyMetadataToggle saveImageAs={saveImageAs} setExportType={setExportType} />
+
+        {/* IMAGE SCALE */}
+        <SelectImageScale scale={scale} setScale={setScale} />
+
+        <InputCustomResolution />
+
+        <InputCompression
+          compression={compression}
+          handleCompressionChange={handleCompressionChange}
+        />
+      </div>
+
+      {/* OUTPUT BEHAVIOR */}
+      <div className={card}>
+        <p className={groupTitle}>{t("SETTINGS.GROUP_OUTPUT")}</p>
+        <SaveOutputFolderToggle />
+        <OverwriteToggle />
+        <TurnOffNotificationsToggle />
+        <TTAModeToggle />
+      </div>
+
+      {/* ADVANCED */}
+      <div className={card}>
+        <p className={groupTitle}>{t("SETTINGS.GROUP_ADVANCED")}</p>
+        <InputGpuId gpuId={gpuId} handleGpuIdChange={handleGpuIdChange} />
+        <InputTileSize />
+        <CustomModelsFolderSelect
+          customModelsPath={customModelsPath}
+          setCustomModelsPath={setCustomModelsPath}
+        />
+      </div>
+
+      {/* LOGS */}
       <LogArea
         copyOnClickHandler={copyOnClickHandler}
         isCopied={isCopied}
         logData={logData}
       />
 
-      {/* THEME SELECTOR */}
-      <SelectTheme />
-
-      <LanguageSwitcher />
-
-      {/* IMAGE FORMAT BUTTONS */}
-      <SelectImageFormat
-        batchMode={batchMode}
-        saveImageAs={saveImageAs}
-        setExportType={setExportType}
-      />
-      
-      {/* COPY METADATA TOGGLE */}
-      <CopyMetadataToggle saveImageAs={saveImageAs} setExportType={setExportType} />
-
-      {/* IMAGE SCALE */}
-      <SelectImageScale scale={scale} setScale={setScale} />
-
-      <InputCustomResolution />
-
-      <InputCompression
-        compression={compression}
-        handleCompressionChange={handleCompressionChange}
-      />
-
-      <SaveOutputFolderToggle />
-
-      <OverwriteToggle />
-      <TurnOffNotificationsToggle />
-      <AutoUpdateToggle />
-      <EnableContributionToggle />
-
-      {/* GPU ID INPUT */}
-      <InputGpuId gpuId={gpuId} handleGpuIdChange={handleGpuIdChange} />
-
-      <InputTileSize />
-
-      {/* CUSTOM MODEL */}
-      <CustomModelsFolderSelect
-        customModelsPath={customModelsPath}
-        setCustomModelsPath={setCustomModelsPath}
-      />
-
-      <TTAModeToggle />
-
-      {/* RESET SETTINGS */}
-      <ResetSettingsButton />
+      {/* ABOUT & RESET */}
+      <div className={card}>
+        <p className={groupTitle}>{t("SETTINGS.GROUP_ABOUT")}</p>
+        <SourceCodeLink />
+        <ResetSettingsButton />
+        <SystemInfo />
+      </div>
 
       {FEATURE_FLAGS.SHOW_UPSCAYL_CLOUD_INFO && (
         <>
@@ -237,8 +236,6 @@ function SettingsTab({
           />
         </>
       )}
-
-      <SystemInfo />
     </div>
   );
 }

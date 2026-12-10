@@ -47,6 +47,14 @@ build-dir/
 #vscode
 .vscode/
 
+# 私域链接明文备份（防反编译密文化的源头，仅本地留存）
+ups/secrets/
+
+# 本地工作目录与 AI 工作记忆（不入公开仓库）
+ups/
+.workbuddy/
+*.log
+
 main/*.js
 main/utils/*.js
 

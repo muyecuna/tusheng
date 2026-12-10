@@ -1,5 +1,5 @@
 {
-  "TITLE": "Upscayl",
+  "TITLE": "图昇",
   "INTRO": "Memperkenalkan Upscayl Cloud!",
   "HEADER": {
     "GITHUB_BUTTON_TITLE": "Bintangi kami di GitHub 😁",
@@ -13,7 +13,9 @@
   },
   "SETTINGS": {
     "TITLE": "Tetapan",
-    "CHANGE_LANGUAGE": { "TITLE": "Tukar Bahasa" },
+    "CHANGE_LANGUAGE": {
+      "TITLE": "Tukar Bahasa"
+    },
     "IMAGE_COMPRESSION": {
       "TITLE": "Pemampatan Imej",
       "DESCRIPTION": "Pemampatan PNG tidak menghilangkan data, jadi ia mungkin tidak mengurangkan saiz fail dengan ketara dan nilai pemampatan yang lebih tinggi mungkin menjejaskan prestasi. Pemampatan JPG dan WebP menghilangkan sebahagian data."
@@ -35,7 +37,7 @@
     },
     "GPU_ID_INPUT": {
       "TITLE": "ID GPU",
-      "DESCRIPTION": "Sila baca Dokumentasi Upscayl untuk maklumat lanjut.",
+      "DESCRIPTION": "Sila baca Dokumentasi 图昇 untuk maklumat lanjut.",
       "ADDITIONAL_DESCRIPTION": "Aktifkan mod prestasi di Windows untuk hasil yang lebih baik."
     },
     "IMAGE_FORMAT": {
@@ -54,7 +56,7 @@
     },
     "IMAGE_SCALE": {
       "TITLE": "Skala Imej",
-      "DESCRIPTION": "Apa-apa melebihi 4X (kecuali 16X Double Upscayl) hanya mengubah saiz imej dan tidak menggunakan peningkatan AI.",
+      "DESCRIPTION": "Apa-apa melebihi 4X (kecuali 16X Double 图昇) hanya mengubah saiz imej dan tidak menggunakan peningkatan AI.",
       "WARNING": "Apa-apa melebihi 5X mungkin menyebabkan masalah prestasi pada sesetengah peranti!",
       "ADDITIONAL_WARNING": "Ini mungkin menyebabkan masalah prestasi pada sesetengah peranti!"
     },
@@ -65,11 +67,11 @@
     },
     "OVERWRITE_TOGGLE": {
       "TITLE": "TULIS GANTI PENINGKATAN SEBELUMNYA",
-      "DESCRIPTION": "Jika diaktifkan, Upscayl akan memproses imej sekali lagi dan bukannya memuatnya secara langsung."
+      "DESCRIPTION": "Jika diaktifkan, 图昇 akan memproses imej sekali lagi dan bukannya memuatnya secara langsung."
     },
     "RESET_SETTINGS": {
       "BUTTON_TITLE": "TETAPKAN SEMULA UPSCAYL",
-      "ALERT": "Upscayl telah ditetapkan semula. Sila mulakan semula aplikasi."
+      "ALERT": "图昇 telah ditetapkan semula. Sila mulakan semula aplikasi."
     },
     "SAVE_OUTPUT_FOLDER": {
       "TITLE": "SIMPAN FOLDER OUTPUT",
@@ -81,7 +83,7 @@
     },
     "ENABLE_CONTRIBUTION": {
       "TITLE": "BANTU TINGKATKAN UPSCAYL",
-      "DESCRIPTION": "Jika diaktifkan, Upscayl akan mengumpulkan data penggunaan tanpa nama untuk meningkatkan antara muka dan ciri-ciri aplikasi."
+      "DESCRIPTION": "Jika diaktifkan, 图昇 akan mengumpulkan data penggunaan tanpa nama untuk meningkatkan antara muka dan ciri-ciri aplikasi."
     },
     "THEME": {
       "TITLE": "TEMA UPSCAYL"
@@ -95,11 +97,11 @@
     },
     "TURN_OFF_NOTIFICATIONS": {
       "TITLE": "MATIKAN PEMBERITAHUAN",
-      "DESCRIPTION": "Jika diaktifkan, Upscayl tidak akan menghantar sebarang pemberitahuan sistem tentang kejayaan atau kegagalan."
+      "DESCRIPTION": "Jika diaktifkan, 图昇 tidak akan menghantar sebarang pemberitahuan sistem tentang kejayaan atau kegagalan."
     },
     "SUPPORT": {
       "TITLE": "Menghadapi masalah?",
-      "DOCS_BUTTON_TITLE": "🙏 DAPATKAN BANTUAN",
+      "DOCS_BUTTON_TITLE": "💬 加入交流群",
       "EMAIL_BUTTON_TITLE": "📧 EMEL PEMBANGUN"
     },
     "TTA_MODE": {
@@ -108,12 +110,23 @@
     },
     "SYSTEM_INFO": {
       "TITLE": "Maklumat Sistem"
+    },
+    "GROUP_SUPPORT": "Support",
+    "GROUP_APPEARANCE": "Appearance",
+    "GROUP_IMAGE": "Image Processing",
+    "GROUP_OUTPUT": "Output Behavior",
+    "GROUP_ADVANCED": "Advanced",
+    "GROUP_ABOUT": "About",
+    "SOURCE_CODE": {
+      "TITLE": "License & Source Code",
+      "DESCRIPTION": "This app is open-sourced under AGPL-3.0. You can obtain the full corresponding source code for free.",
+      "LINK": "Get Source Code"
     }
   },
   "APP": {
-    "TITLE": "Upscayl",
+    "TITLE": "图昇",
     "BATCH_MODE": {
-      "TITLE": "Upscayl Kelompok",
+      "TITLE": "图昇 Kelompok",
       "DESCRIPTION": "Ini akan membolehkan anda mengupscayl semua fail dalam folder sekaligus"
     },
     "FILE_SELECTION": {
@@ -156,16 +169,32 @@
         "high-fidelity-4x": {
           "NAME": "High Fidelity",
           "DESCRIPTION": "Untuk semua jenis imej dengan fokus pada perincian realistik dan tekstur lancar."
+        },
+        "4xHFA2k": {
+          "NAME": "Anime Enhance 4x",
+          "DESCRIPTION": "High-quality anime/illustration model by Phhofm. Crisp lines and clean colors — the best choice for 2D artwork."
+        },
+        "4xLSDIRCompactC3": {
+          "NAME": "Photo Fast 4x",
+          "DESCRIPTION": "Lightweight Compact architecture, several times faster than regular models. Great for quick real-photo enhancement."
+        },
+        "RealESRGAN_General_x4_v3": {
+          "NAME": "General Fast 4x",
+          "DESCRIPTION": "Official lightweight Real-ESRGAN model. Small and fast — a solid balanced choice for everyday images."
+        },
+        "realesr-animevideov3-x4": {
+          "NAME": "Anime Ultrafast 4x",
+          "DESCRIPTION": "Official Real-ESRGAN anime model (trained on animation frames). Ultra small and fast — ideal for anime images."
         }
       }
     },
     "DOUBLE_UPSCAYL": {
-      "TITLE": "Double Upscayl",
+      "TITLE": "Double 图昇",
       "DESCRIPTION": "Aktifkan pilihan ini untuk menjalankan upscayl dua kali pada satu imej. Perhatikan bahawa ini mungkin menyebabkan peningkatan ketara dalam masa pemprosesan dan mungkin masalah prestasi untuk skala lebih besar daripada 4X."
     },
     "OUTPUT_PATH_SELECTION": {
       "TITLE": "Langkah 3",
-      "MAC_APP_STORE_ALERT": "Disebabkan sekatan keselamatan MacOS App Store, Upscayl memerlukan anda memilih folder output setiap kali anda memulakan aplikasi.\n\nUntuk mengelakkan ini, anda boleh menyimpan folder output lalai secara kekal dalam tab 'Tetapan' Upscayl.",
+      "MAC_APP_STORE_ALERT": "Disebabkan sekatan keselamatan MacOS App Store, 图昇 memerlukan anda memilih folder output setiap kali anda memulakan aplikasi.\n\nUntuk mengelakkan ini, anda boleh menyimpan folder output lalai secara kekal dalam tab 'Tetapan' 图昇.",
       "NOT_SELECTED": "Tidak Dipilih",
       "DEFAULT_IMG_PATH": "Lalai ke laluan Imej",
       "DEFAULT_FOLDER_PATH": "Lalai ke laluan Folder",
@@ -173,28 +202,28 @@
     },
     "SCALE_SELECTION": {
       "TITLE": "Langkah 4",
-      "FROM_TITLE": "Upscayl dari ",
+      "FROM_TITLE": "图昇 dari ",
       "TO_TITLE": " kepada ",
       "NO_OUTPUT_FOLDER_ALERT": "Sila pilih folder output terlebih dahulu",
-      "START_BUTTON_TITLE": "Upscayl 🚀",
-      "IN_PROGRESS_BUTTON_TITLE": "Sedang Upscayl ⏳"
+      "START_BUTTON_TITLE": "图昇 🚀",
+      "IN_PROGRESS_BUTTON_TITLE": "Sedang 图昇 ⏳"
     },
     "MORE_OPTIONS_DRAWER": {
       "RESET_BUTTON_TITLE": "Tetapkan Semula Imej",
       "LENS_VIEW_TITLE": "Paparan Kanta",
       "SLIDER_VIEW_TITLE": "Paparan Peluncur",
       "ZOOM_AMOUNT_TITLE": "Jumlah Zum",
-      "TOTAL_UPSCAYLS": "Jumlah Upscayl",
-      "TOTAL_BATCH_UPSCAYLS": "Jumlah Upscayl Kelompok",
-      "TOTAL_IMAGE_UPSCAYLS": "Jumlah Upscayl Imej",
-      "TOTAL_DOUBLE_UPSCAYLS": "Jumlah Double Upscayl",
-      "AVERAGE_UPSCAYL_TIME": "Purata Masa Upscayl",
-      "LAST_UPSCAYL_DURATION": "Tempoh Upscayl Terakhir",
+      "TOTAL_UPSCAYLS": "Jumlah 图昇",
+      "TOTAL_BATCH_UPSCAYLS": "Jumlah 图昇 Kelompok",
+      "TOTAL_IMAGE_UPSCAYLS": "Jumlah 图昇 Imej",
+      "TOTAL_DOUBLE_UPSCAYLS": "Jumlah Double 图昇",
+      "AVERAGE_UPSCAYL_TIME": "Purata Masa 图昇",
+      "LAST_UPSCAYL_DURATION": "Tempoh 图昇 Terakhir",
       "LAST_USED_AT": "Terakhir Digunakan Pada"
     },
     "PROGRESS_BAR": {
-      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "Upscayl Kelompok Sedang Berjalan:",
-      "IN_PROGRESS_TITLE": "Melakukan magik Upscayl...",
+      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "图昇 Kelompok Sedang Berjalan:",
+      "IN_PROGRESS_TITLE": "Melakukan magik 图昇...",
       "STOP_BUTTON_TITLE": "HENTI"
     },
     "RESET_BUTTON_TITLE": "Tetapkan Semula",
@@ -209,19 +238,34 @@
       "PROCESSING_TITLE": "Memproses imej...",
       "SCALING_CONVERTING_TITLE": "Mengubah saiz dan menukar imej...",
       "WAIT_TITLE": "Tunggu sebentar...",
-      "SUCCESS_TITLE": "Upscayl Berjaya!",
+      "SUCCESS_TITLE": "图昇 Berjaya!",
       "BATCH": {
         "SELECTED_FOLDER_TITLE": "Folder yang dipilih:",
         "DONE_TITLE": "Semuanya selesai!",
-        "OPEN_UPSCAYLED_FOLDER_TITLE": "Buka Folder Upscayl"
+        "OPEN_UPSCAYLED_FOLDER_TITLE": "Buka Folder 图昇"
       }
     },
     "SLIDER": {
       "ORIGINAL_TITLE": "Asal",
-      "UPSCAYLED_TITLE": "Upscayl"
+      "UPSCAYLED_TITLE": "图昇"
     },
     "DIALOG_BOX": {
       "CLOSE": "Tutup"
+    },
+    "VIDEO": {
+      "TAB_TITLE": "Video",
+      "EMPTY_DESC": "Choose or drop an MP4, MKV or WEBM video, then click the button on the left to start.",
+      "SELECT_TITLE": "Select Video",
+      "SELECT_BUTTON": "Select Video File",
+      "MODEL_TITLE": "Select Model",
+      "OUTPUT_TITLE": "Select Output Folder",
+      "OUTPUT_BUTTON": "Select Output Folder",
+      "START_TITLE": "Enhance Video",
+      "START_BUTTON": "Enhance Video",
+      "CANCEL_BUTTON": "Cancel Processing",
+      "MODE_COMPLETE": "Complete mode: watch after full processing",
+      "MODE_LIVE": "Live preview: watch frames while processing",
+      "LIVE_HINT": "Live preview of enhanced frames (output video will appear when done)"
     }
   },
   "ERRORS": {
@@ -243,7 +287,7 @@
     },
     "EXCEPTION_ERROR": {
       "TITLE": "Ralat Pengecualian",
-      "DESCRIPTION": "Upscayl menghadapi ralat. Mungkin, binari upscayl gagal melaksanakan arahan dengan betul. Cuba semak log untuk melihat jika anda mendapat sebarang maklumat. Anda boleh menghantar isu di repositori GitHub Upscayl untuk mendapatkan bantuan lebih lanjut."
+      "DESCRIPTION": "图昇 menghadapi ralat. Mungkin, binari upscayl gagal melaksanakan arahan dengan betul. Cuba semak log untuk melihat jika anda mendapat sebarang maklumat. Anda boleh menghantar isu di repositori GitHub 图昇 untuk mendapatkan bantuan lebih lanjut."
     },
     "GENERIC_ERROR": {
       "TITLE": "Ralat"
@@ -266,8 +310,8 @@
       "TITLE": "Ralat Salinan Metadata",
       "DESCRIPTION": "Tidak dapat menyalin metadata dari imej asal ke imej yang dihasilkan. ({data})"
     },
-    "OPEN_DOCS_TITLE": "Buka Dokumen",
-    "OPEN_DOCS_BUTTON_TITLE": "Penyelesaian Masalah"
+    "OPEN_DOCS_TITLE": "加入交流群反馈问题",
+    "OPEN_DOCS_BUTTON_TITLE": "💬 进群求助"
   },
   "WARNING": {
     "GENERIC_WARNING": {
@@ -294,7 +338,7 @@
     "GET_STARTED_BUTTON_TITLE": "Mulakan",
     "SETTINGS_NOTE": "Anda boleh mengubah tetapan ini kemudian.",
     "STEP_1": {
-      "TITLE": "Selamat datang ke Upscayl 🎉",
+      "TITLE": "Selamat datang ke 图昇 🎉",
       "DESCRIPTION": "Mari mulakan dengan beberapa langkah cepat."
     },
     "STEP_2": {
@@ -302,12 +346,12 @@
       "DESCRIPTION": "Konfigurasikan tetapan awal anda."
     },
     "STEP_3": {
-      "TITLE": "Bagaimana saya menggunakan Upscayl? 🚀",
+      "TITLE": "Bagaimana saya menggunakan 图昇? 🚀",
       "DESCRIPTION": "Tonton video pendek ini untuk mengetahui tentang ciri-ciri baharu."
     },
     "STEP_4": {
       "TITLE": "Anda Sudah Bersedia! 🎉",
-      "DESCRIPTION": "Anda sudah bersedia untuk mula meningkatkan saiz imej dengan Upscayl!"
+      "DESCRIPTION": "Anda sudah bersedia untuk mula meningkatkan saiz imej dengan 图昇!"
     }
   }
 }

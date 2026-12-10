@@ -3,6 +3,7 @@ import { IpcRenderer } from "electron";
 export interface IElectronAPI {
   on: (command, func?) => IpcRenderer;
   off: (command, func?) => IpcRenderer;
+  removeListeners: (commands: string | string[]) => void;
   send: <T>(command, func?: T) => IpcRenderer;
   invoke: (command, func?) => any;
   platform: "mac" | "win" | "linux";

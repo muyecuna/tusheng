@@ -1,5 +1,5 @@
 {
-  "TITLE": "Upscayl",
+  "TITLE": "图昇",
   "INTRO": "Bemutatjuk az Upscayl Cloud-ot!",
   "HEADER": {
     "GITHUB_BUTTON_TITLE": "Csillagozz be minket GitHubon 😁",
@@ -13,7 +13,9 @@
   },
   "SETTINGS": {
     "TITLE": "Beállítások",
-    "CHANGE_LANGUAGE": { "TITLE": "Nyelvváltás" },
+    "CHANGE_LANGUAGE": {
+      "TITLE": "Nyelvváltás"
+    },
     "IMAGE_COMPRESSION": {
       "TITLE": "Képtömörítés",
       "DESCRIPTION": "A PNG-tömörítés veszteségmentes, ezért nem feltétlenül csökkenti jelentősen a fájl méretét, és a magasabb tömörítési értékek ronthatják a teljesítményt. A JPG és WebP tömörítés viszont veszteséges."
@@ -35,7 +37,7 @@
     },
     "GPU_ID_INPUT": {
       "TITLE": "GPU AZONOSÍTÓ",
-      "DESCRIPTION": "További információkért olvasd el az Upscayl dokumentációját.",
+      "DESCRIPTION": "További információkért olvasd el az 图昇 dokumentációját.",
       "ADDITIONAL_DESCRIPTION": "A jobb eredmények érdekében engedélyezd a teljesítmény módot a Windows-on."
     },
     "IMAGE_FORMAT": {
@@ -54,7 +56,7 @@
     },
     "IMAGE_SCALE": {
       "TITLE": "Képméretezés",
-      "DESCRIPTION": "A 4X fölötti értékek (kivéve a 16X dupla Upscayl) csak átméretezik a képet, és nem használnak AI felnagyítást.",
+      "DESCRIPTION": "A 4X fölötti értékek (kivéve a 16X dupla 图昇) csak átméretezik a képet, és nem használnak AI felnagyítást.",
       "WARNING": "Az 5X fölötti értékek egyes eszközökön teljesítményproblémákat okozhatnak!",
       "ADDITIONAL_WARNING": "Ez egyes eszközökön teljesítményproblémákat okozhat!"
     },
@@ -65,11 +67,11 @@
     },
     "OVERWRITE_TOGGLE": {
       "TITLE": "ELŐZŐ FELNAGYÍTÁS FELÜLÍRÁSA",
-      "DESCRIPTION": "Ha be van kapcsolva, az Upscayl újra feldolgozza a képet ahelyett, hogy közvetlenül betöltené."
+      "DESCRIPTION": "Ha be van kapcsolva, az 图昇 újra feldolgozza a képet ahelyett, hogy közvetlenül betöltené."
     },
     "RESET_SETTINGS": {
       "BUTTON_TITLE": "UPSCAYL VISSZAÁLLÍTÁSA",
-      "ALERT": "Az Upscayl vissza lett állítva. Kérjük, indítsd újra az alkalmazást."
+      "ALERT": "Az 图昇 vissza lett állítva. Kérjük, indítsd újra az alkalmazást."
     },
     "SAVE_OUTPUT_FOLDER": {
       "TITLE": "KIMENETI MAPPA MENTÉSE",
@@ -81,7 +83,7 @@
     },
     "ENABLE_CONTRIBUTION": {
       "TITLE": "SEGÍTS FEJLESZTENI AZ UPSCAYL-T",
-      "DESCRIPTION": "Ha be van kapcsolva, az Upscayl névtelen használati adatokat gyűjt az alkalmazás felületének és funkcióinak javítása érdekében."
+      "DESCRIPTION": "Ha be van kapcsolva, az 图昇 névtelen használati adatokat gyűjt az alkalmazás felületének és funkcióinak javítása érdekében."
     },
     "THEME": {
       "TITLE": "UPSCAYL TÉMA"
@@ -95,11 +97,11 @@
     },
     "TURN_OFF_NOTIFICATIONS": {
       "TITLE": "ÉRTESÍTÉSEK KIKAPCSOLÁSA",
-      "DESCRIPTION": "Ha be van kapcsolva, az Upscayl nem küld rendszerszintű értesítéseket siker vagy hiba esetén."
+      "DESCRIPTION": "Ha be van kapcsolva, az 图昇 nem küld rendszerszintű értesítéseket siker vagy hiba esetén."
     },
     "SUPPORT": {
       "TITLE": "Problémába ütköztél?",
-      "DOCS_BUTTON_TITLE": "🙏 SEGÍTSÉG KÉRÉSE",
+      "DOCS_BUTTON_TITLE": "💬 加入交流群",
       "EMAIL_BUTTON_TITLE": "📧 E-MAIL A FEJLESZTŐNEK"
     },
     "TTA_MODE": {
@@ -108,12 +110,23 @@
     },
     "SYSTEM_INFO": {
       "TITLE": "Rendszerinformációk"
+    },
+    "GROUP_SUPPORT": "Support",
+    "GROUP_APPEARANCE": "Appearance",
+    "GROUP_IMAGE": "Image Processing",
+    "GROUP_OUTPUT": "Output Behavior",
+    "GROUP_ADVANCED": "Advanced",
+    "GROUP_ABOUT": "About",
+    "SOURCE_CODE": {
+      "TITLE": "License & Source Code",
+      "DESCRIPTION": "This app is open-sourced under AGPL-3.0. You can obtain the full corresponding source code for free.",
+      "LINK": "Get Source Code"
     }
   },
   "APP": {
-    "TITLE": "Upscayl",
+    "TITLE": "图昇",
     "BATCH_MODE": {
-      "TITLE": "Csoportos Upscayl",
+      "TITLE": "Csoportos 图昇",
       "DESCRIPTION": "Lehetővé teszi, hogy egy mappa összes fájlját egyszerre felskálázd"
     },
     "FILE_SELECTION": {
@@ -156,16 +169,32 @@
         "high-fidelity-4x": {
           "NAME": "High Fidelity",
           "DESCRIPTION": "Mindenféle képhez, a realisztikus részletek és sima textúrák kiemelésével."
+        },
+        "4xHFA2k": {
+          "NAME": "Anime Enhance 4x",
+          "DESCRIPTION": "High-quality anime/illustration model by Phhofm. Crisp lines and clean colors — the best choice for 2D artwork."
+        },
+        "4xLSDIRCompactC3": {
+          "NAME": "Photo Fast 4x",
+          "DESCRIPTION": "Lightweight Compact architecture, several times faster than regular models. Great for quick real-photo enhancement."
+        },
+        "RealESRGAN_General_x4_v3": {
+          "NAME": "General Fast 4x",
+          "DESCRIPTION": "Official lightweight Real-ESRGAN model. Small and fast — a solid balanced choice for everyday images."
+        },
+        "realesr-animevideov3-x4": {
+          "NAME": "Anime Ultrafast 4x",
+          "DESCRIPTION": "Official Real-ESRGAN anime model (trained on animation frames). Ultra small and fast — ideal for anime images."
         }
       }
     },
     "DOUBLE_UPSCAYL": {
-      "TITLE": "Dupla Upscayl",
-      "DESCRIPTION": "Kapcsold be ezt az opciót, hogy kétszer fusson le az Upscayl egy képen. Ez jelentősen megnövelheti a feldolgozási időt, és 4X fölötti nagyítás esetén teljesítményproblémákat okozhat."
+      "TITLE": "Dupla 图昇",
+      "DESCRIPTION": "Kapcsold be ezt az opciót, hogy kétszer fusson le az 图昇 egy képen. Ez jelentősen megnövelheti a feldolgozási időt, és 4X fölötti nagyítás esetén teljesítményproblémákat okozhat."
     },
     "OUTPUT_PATH_SELECTION": {
       "TITLE": "3. Lépés",
-      "MAC_APP_STORE_ALERT": "A MacOS App Store biztonsági korlátozásai miatt az Upscayl minden indításkor kéri a kimeneti mappa kiválasztását.\n\nEnnek elkerülése érdekében az Upscayl 'Beállítások' fülén tartósan beállítható egy alapértelmezett mentési mappa.",
+      "MAC_APP_STORE_ALERT": "A MacOS App Store biztonsági korlátozásai miatt az 图昇 minden indításkor kéri a kimeneti mappa kiválasztását.\n\nEnnek elkerülése érdekében az 图昇 'Beállítások' fülén tartósan beállítható egy alapértelmezett mentési mappa.",
       "NOT_SELECTED": "Nincs kiválasztva",
       "DEFAULT_IMG_PATH": "Alapértelmezés a kép helyére",
       "DEFAULT_FOLDER_PATH": "Alapértelmezés a mappa helyére",
@@ -176,25 +205,25 @@
       "FROM_TITLE": "Méretezés: ",
       "TO_TITLE": " → ",
       "NO_OUTPUT_FOLDER_ALERT": "Először válassz mentési mappát",
-      "START_BUTTON_TITLE": "Upscayl 🚀",
-      "IN_PROGRESS_BUTTON_TITLE": "Upscaylezés ⏳"
+      "START_BUTTON_TITLE": "图昇 🚀",
+      "IN_PROGRESS_BUTTON_TITLE": "图昇ezés ⏳"
     },
     "MORE_OPTIONS_DRAWER": {
       "RESET_BUTTON_TITLE": "Kép visszaállítása",
       "LENS_VIEW_TITLE": "Lencse nézet",
       "SLIDER_VIEW_TITLE": "Csúszka nézet",
       "ZOOM_AMOUNT_TITLE": "Nagyítás mértéke",
-      "TOTAL_UPSCAYLS": "Összes Upscayl",
-      "TOTAL_BATCH_UPSCAYLS": "Összes csoportos Upscayl",
-      "TOTAL_IMAGE_UPSCAYLS": "Összes kép Upscayl",
-      "TOTAL_DOUBLE_UPSCAYLS": "Összes dupla Upscayl",
-      "AVERAGE_UPSCAYL_TIME": "Átlagos Upscayl időtartam",
-      "LAST_UPSCAYL_DURATION": "Utolsó Upscayl időtartama",
+      "TOTAL_UPSCAYLS": "Összes 图昇",
+      "TOTAL_BATCH_UPSCAYLS": "Összes csoportos 图昇",
+      "TOTAL_IMAGE_UPSCAYLS": "Összes kép 图昇",
+      "TOTAL_DOUBLE_UPSCAYLS": "Összes dupla 图昇",
+      "AVERAGE_UPSCAYL_TIME": "Átlagos 图昇 időtartam",
+      "LAST_UPSCAYL_DURATION": "Utolsó 图昇 időtartama",
       "LAST_USED_AT": "Utoljára használva"
     },
     "PROGRESS_BAR": {
-      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "Csoportos Upscayl Folyamatban:",
-      "IN_PROGRESS_TITLE": "Az Upscayl varázslata folyamatban...",
+      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "Csoportos 图昇 Folyamatban:",
+      "IN_PROGRESS_TITLE": "Az 图昇 varázslata folyamatban...",
       "STOP_BUTTON_TITLE": "MEGÁLLÍTÁS"
     },
     "RESET_BUTTON_TITLE": "Visszaállítás",
@@ -209,11 +238,11 @@
       "PROCESSING_TITLE": "Kép feldolgozása...",
       "SCALING_CONVERTING_TITLE": "Kép átméretezése és konvertálása...",
       "WAIT_TITLE": "Egy pillanat...",
-      "SUCCESS_TITLE": "Sikeres Upscayl!",
+      "SUCCESS_TITLE": "Sikeres 图昇!",
       "BATCH": {
         "SELECTED_FOLDER_TITLE": "Választott mappa:",
         "DONE_TITLE": "Kész!",
-        "OPEN_UPSCAYLED_FOLDER_TITLE": "Upscayl mappa megnyitása"
+        "OPEN_UPSCAYLED_FOLDER_TITLE": "图昇 mappa megnyitása"
       }
     },
     "SLIDER": {
@@ -222,6 +251,21 @@
     },
     "DIALOG_BOX": {
       "CLOSE": "Bezár"
+    },
+    "VIDEO": {
+      "TAB_TITLE": "Video",
+      "EMPTY_DESC": "Choose or drop an MP4, MKV or WEBM video, then click the button on the left to start.",
+      "SELECT_TITLE": "Select Video",
+      "SELECT_BUTTON": "Select Video File",
+      "MODEL_TITLE": "Select Model",
+      "OUTPUT_TITLE": "Select Output Folder",
+      "OUTPUT_BUTTON": "Select Output Folder",
+      "START_TITLE": "Enhance Video",
+      "START_BUTTON": "Enhance Video",
+      "CANCEL_BUTTON": "Cancel Processing",
+      "MODE_COMPLETE": "Complete mode: watch after full processing",
+      "MODE_LIVE": "Live preview: watch frames while processing",
+      "LIVE_HINT": "Live preview of enhanced frames (output video will appear when done)"
     }
   },
   "ERRORS": {
@@ -243,7 +287,7 @@
     },
     "EXCEPTION_ERROR": {
       "TITLE": "Kivétel hiba",
-      "DESCRIPTION": "Az Upscayl hibába ütközött. Valószínűleg az upscayl bináris nem futott le megfelelően. Nézd meg a naplókat további információért. Segítségért feltehetsz egy hibajegyet az Upscayl GitHub oldalán."
+      "DESCRIPTION": "Az 图昇 hibába ütközött. Valószínűleg az upscayl bináris nem futott le megfelelően. Nézd meg a naplókat további információért. Segítségért feltehetsz egy hibajegyet az 图昇 GitHub oldalán."
     },
     "GENERIC_ERROR": {
       "TITLE": "Hiba"
@@ -266,8 +310,8 @@
       "TITLE": "Metaadat másolási hiba",
       "DESCRIPTION": "Nem sikerült átmásolni a metaadatokat az eredeti képről a generált képre. ({data})"
     },
-    "OPEN_DOCS_TITLE": "Dokumentáció megnyitása",
-    "OPEN_DOCS_BUTTON_TITLE": "Hibaelhárítás"
+    "OPEN_DOCS_TITLE": "加入交流群反馈问题",
+    "OPEN_DOCS_BUTTON_TITLE": "💬 进群求助"
   },
   "WARNING": {
     "GENERIC_WARNING": {
@@ -294,7 +338,7 @@
     "GET_STARTED_BUTTON_TITLE": "Kezdés",
     "SETTINGS_NOTE": "Ezeket a beállításokat később bármikor megváltoztathatod.",
     "STEP_1": {
-      "TITLE": "Üdvözlünk az Upscayl-ben 🎉",
+      "TITLE": "Üdvözlünk az 图昇-ben 🎉",
       "DESCRIPTION": "Kezdjük néhány gyors lépéssel."
     },
     "STEP_2": {
@@ -302,12 +346,12 @@
       "DESCRIPTION": "Állítsd be az elsődleges beállításokat."
     },
     "STEP_3": {
-      "TITLE": "Hogyan használd az Upscayl-t? 🚀",
+      "TITLE": "Hogyan használd az 图昇-t? 🚀",
       "DESCRIPTION": "Nézd meg ezt a rövid videót az új funkcióinkról."
     },
     "STEP_4": {
       "TITLE": "Minden készen áll! 🎉",
-      "DESCRIPTION": "Készen állsz, hogy képeket javíts az Upscayl segítségével!"
+      "DESCRIPTION": "Készen állsz, hogy képeket javíts az 图昇 segítségével!"
     }
   }
 }

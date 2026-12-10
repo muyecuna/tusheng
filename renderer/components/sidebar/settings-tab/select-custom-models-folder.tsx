@@ -1,5 +1,6 @@
 import React from "react";
 import { ELECTRON_COMMANDS } from "@common/electron-commands";
+import { CUSTOM_MODELS_URL } from "@common/support-config";
 import { useAtomValue } from "jotai";
 import { translationAtom } from "@/atoms/translations-atom";
 
@@ -19,15 +20,13 @@ export function CustomModelsFolderSelect({
       <p className="text-sm font-medium">{t("SETTINGS.CUSTOM_MODELS.TITLE")}</p>
       <p className="text-xs text-base-content/80">
         {t("SETTINGS.CUSTOM_MODELS.DESCRIPTION")}{" "}
-        <a
-          href="https://github.com/upscayl/custom-models/blob/main/README.md"
-          className="link uppercase underline"
-          target="_blank"
-        >
-          {t("SETTINGS.CUSTOM_MODELS.LINK_TITLE")}
+        <a href={CUSTOM_MODELS_URL} className="link link-primary" target="_blank">
+          更多模型下载
         </a>
       </p>
-      <p className="text-sm text-base-content/60">{customModelsPath}</p>
+      <p className="break-all font-mono text-xs text-base-content/60">
+        {customModelsPath}
+      </p>
       <button
         className="btn btn-primary"
         onClick={async () => {

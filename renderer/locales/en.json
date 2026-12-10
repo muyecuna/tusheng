@@ -1,5 +1,5 @@
 {
-  "TITLE": "Upscayl",
+  "TITLE": "图昇",
   "INTRO": "Introducing Upscayl Cloud!",
   "HEADER": {
     "GITHUB_BUTTON_TITLE": "Star us on GitHub 😁",
@@ -13,7 +13,9 @@
   },
   "SETTINGS": {
     "TITLE": "Settings",
-    "CHANGE_LANGUAGE": { "TITLE": "Change Language" },
+    "CHANGE_LANGUAGE": {
+      "TITLE": "Change Language"
+    },
     "IMAGE_COMPRESSION": {
       "TITLE": "Image Compression",
       "DESCRIPTION": "PNG compression is lossless, so it might not reduce the file size significantly and higher compression values might affect the performance. JPG and WebP compression is lossy."
@@ -35,7 +37,7 @@
     },
     "GPU_ID_INPUT": {
       "TITLE": "GPU ID",
-      "DESCRIPTION": "Please read the Upscayl Documentation for more information.",
+      "DESCRIPTION": "Please read the 图昇 Documentation for more information.",
       "ADDITIONAL_DESCRIPTION": "Enable performance mode on Windows for better results."
     },
     "IMAGE_FORMAT": {
@@ -54,7 +56,7 @@
     },
     "IMAGE_SCALE": {
       "TITLE": "Image Scale",
-      "DESCRIPTION": "Anything above 4X (except 16X Double Upscayl) only resizes the image and does not use AI upscaling.",
+      "DESCRIPTION": "Anything above 4X (except 16X Double 图昇) only resizes the image and does not use AI upscaling.",
       "WARNING": "Anything above 5X may cause performance issues on some devices!",
       "ADDITIONAL_WARNING": "This may cause performance issues on some devices!"
     },
@@ -65,11 +67,11 @@
     },
     "OVERWRITE_TOGGLE": {
       "TITLE": "OVERWRITE PREVIOUS UPSCALE",
-      "DESCRIPTION": "If enabled, Upscayl will process the image again instead of loading it directly."
+      "DESCRIPTION": "If enabled, 图昇 will process the image again instead of loading it directly."
     },
     "RESET_SETTINGS": {
       "BUTTON_TITLE": "RESET UPSCAYL",
-      "ALERT": "Upscayl has been reset. Please restart the app."
+      "ALERT": "图昇 has been reset. Please restart the app."
     },
     "SAVE_OUTPUT_FOLDER": {
       "TITLE": "SAVE OUTPUT FOLDER",
@@ -81,7 +83,7 @@
     },
     "ENABLE_CONTRIBUTION": {
       "TITLE": "HELP IMPROVE UPSCAYL",
-      "DESCRIPTION": "If enabled, Upscayl will collect anonymous usage data to improve the application interface and features."
+      "DESCRIPTION": "If enabled, 图昇 will collect anonymous usage data to improve the application interface and features."
     },
     "THEME": {
       "TITLE": "UPSCAYL THEME"
@@ -95,11 +97,11 @@
     },
     "TURN_OFF_NOTIFICATIONS": {
       "TITLE": "TURN OFF NOTIFICATIONS",
-      "DESCRIPTION": "If enabled, Upscayl will not send any system notifications on success or failure."
+      "DESCRIPTION": "If enabled, 图昇 will not send any system notifications on success or failure."
     },
     "SUPPORT": {
       "TITLE": "Having issues?",
-      "DOCS_BUTTON_TITLE": "🙏 GET HELP",
+      "DOCS_BUTTON_TITLE": "💬 加入交流群",
       "EMAIL_BUTTON_TITLE": "📧 EMAIL DEVELOPER"
     },
     "TTA_MODE": {
@@ -108,13 +110,24 @@
     },
     "SYSTEM_INFO": {
       "TITLE": "System Info"
+    },
+    "GROUP_SUPPORT": "Support",
+    "GROUP_APPEARANCE": "Appearance",
+    "GROUP_IMAGE": "Image Processing",
+    "GROUP_OUTPUT": "Output Behavior",
+    "GROUP_ADVANCED": "Advanced",
+    "GROUP_ABOUT": "About",
+    "SOURCE_CODE": {
+      "TITLE": "License & Source Code",
+      "DESCRIPTION": "This app is open-sourced under AGPL-3.0. You can obtain the full corresponding source code for free.",
+      "LINK": "Get Source Code"
     }
   },
   "APP": {
-    "TITLE": "Upscayl",
+    "TITLE": "图昇",
     "BATCH_MODE": {
-      "TITLE": "Batch Upscayl",
-      "DESCRIPTION": "This will let you Upscayl all files in a folder at once"
+      "TITLE": "Batch 图昇",
+      "DESCRIPTION": "This will let you 图昇 all files in a folder at once"
     },
     "FILE_SELECTION": {
       "TITLE": "Step 1",
@@ -156,16 +169,32 @@
         "high-fidelity-4x": {
           "NAME": "High Fidelity",
           "DESCRIPTION": "For all kinds of images with a focus on realistic details and smooth textures."
+        },
+        "4xHFA2k": {
+          "NAME": "Anime Enhance 4x",
+          "DESCRIPTION": "High-quality anime/illustration model by Phhofm. Crisp lines and clean colors — the best choice for 2D artwork."
+        },
+        "4xLSDIRCompactC3": {
+          "NAME": "Photo Fast 4x",
+          "DESCRIPTION": "Lightweight Compact architecture, several times faster than regular models. Great for quick real-photo enhancement."
+        },
+        "RealESRGAN_General_x4_v3": {
+          "NAME": "General Fast 4x",
+          "DESCRIPTION": "Official lightweight Real-ESRGAN model. Small and fast — a solid balanced choice for everyday images."
+        },
+        "realesr-animevideov3-x4": {
+          "NAME": "Anime Ultrafast 4x",
+          "DESCRIPTION": "Official Real-ESRGAN anime model (trained on animation frames). Ultra small and fast — ideal for anime images."
         }
       }
     },
     "DOUBLE_UPSCAYL": {
-      "TITLE": "Double Upscayl",
+      "TITLE": "Double 图昇",
       "DESCRIPTION": "Enable this option to run upscayl twice on an image. Note that this may cause a significant increase in processing time and possibly performance issues for scales greater than 4X."
     },
     "OUTPUT_PATH_SELECTION": {
       "TITLE": "Step 3",
-      "MAC_APP_STORE_ALERT": "Due to MacOS App Store security restrictions, Upscayl requires you to select an output folder everytime you start it.\n\nTo avoid this, you can permanently save a default output folder in the Upscayl 'Settings' tab.",
+      "MAC_APP_STORE_ALERT": "Due to MacOS App Store security restrictions, 图昇 requires you to select an output folder everytime you start it.\n\nTo avoid this, you can permanently save a default output folder in the 图昇 'Settings' tab.",
       "NOT_SELECTED": "Not Selected",
       "DEFAULT_IMG_PATH": "Defaults to Image's path",
       "DEFAULT_FOLDER_PATH": "Defaults to  Folder's path",
@@ -173,28 +202,28 @@
     },
     "SCALE_SELECTION": {
       "TITLE": "Step 4",
-      "FROM_TITLE": "Upscayl from ",
+      "FROM_TITLE": "图昇 from ",
       "TO_TITLE": " to ",
       "NO_OUTPUT_FOLDER_ALERT": "Please select an output folder first",
-      "START_BUTTON_TITLE": "Upscayl 🚀",
-      "IN_PROGRESS_BUTTON_TITLE": "Upscayling ⏳"
+      "START_BUTTON_TITLE": "图昇 🚀",
+      "IN_PROGRESS_BUTTON_TITLE": "图昇ing ⏳"
     },
     "MORE_OPTIONS_DRAWER": {
       "RESET_BUTTON_TITLE": "Reset Image",
       "LENS_VIEW_TITLE": "Lens View",
       "SLIDER_VIEW_TITLE": "Slider View",
       "ZOOM_AMOUNT_TITLE": "Zoom Amount",
-      "TOTAL_UPSCAYLS": "Total Upscayls",
-      "TOTAL_BATCH_UPSCAYLS": "Total Batch Upscayls",
-      "TOTAL_IMAGE_UPSCAYLS": "Total Image Upscayls",
-      "TOTAL_DOUBLE_UPSCAYLS": "Total Double Upscayls",
-      "AVERAGE_UPSCAYL_TIME": "Average Upscayl Time",
-      "LAST_UPSCAYL_DURATION": "Last Upscayl Duration",
+      "TOTAL_UPSCAYLS": "Total 图昇s",
+      "TOTAL_BATCH_UPSCAYLS": "Total Batch 图昇s",
+      "TOTAL_IMAGE_UPSCAYLS": "Total Image 图昇s",
+      "TOTAL_DOUBLE_UPSCAYLS": "Total Double 图昇s",
+      "AVERAGE_UPSCAYL_TIME": "Average 图昇 Time",
+      "LAST_UPSCAYL_DURATION": "Last 图昇 Duration",
       "LAST_USED_AT": "Last Used At"
     },
     "PROGRESS_BAR": {
-      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "Batch Upscayl In Progress:",
-      "IN_PROGRESS_TITLE": "Doing the Upscayl magic...",
+      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "Batch 图昇 In Progress:",
+      "IN_PROGRESS_TITLE": "Doing the 图昇 magic...",
       "STOP_BUTTON_TITLE": "STOP"
     },
     "RESET_BUTTON_TITLE": "Reset",
@@ -209,19 +238,34 @@
       "PROCESSING_TITLE": "Processing the image...",
       "SCALING_CONVERTING_TITLE": "Scaling and converting image...",
       "WAIT_TITLE": "Hold on...",
-      "SUCCESS_TITLE": "Upscayl Successful!",
+      "SUCCESS_TITLE": "图昇 Successful!",
       "BATCH": {
         "SELECTED_FOLDER_TITLE": "Selected folder:",
         "DONE_TITLE": "All done!",
-        "OPEN_UPSCAYLED_FOLDER_TITLE": "Open Upscayled Folder"
+        "OPEN_UPSCAYLED_FOLDER_TITLE": "Open 图昇ed Folder"
       }
     },
     "SLIDER": {
       "ORIGINAL_TITLE": "Original",
-      "UPSCAYLED_TITLE": "Upscayled"
+      "UPSCAYLED_TITLE": "图昇ed"
     },
     "DIALOG_BOX": {
       "CLOSE": "Close"
+    },
+    "VIDEO": {
+      "TAB_TITLE": "Video",
+      "EMPTY_DESC": "Choose or drop an MP4, MKV or WEBM video, then click the button on the left to start.",
+      "SELECT_TITLE": "Select Video",
+      "SELECT_BUTTON": "Select Video File",
+      "MODEL_TITLE": "Select Model",
+      "OUTPUT_TITLE": "Select Output Folder",
+      "OUTPUT_BUTTON": "Select Output Folder",
+      "START_TITLE": "Enhance Video",
+      "START_BUTTON": "Enhance Video",
+      "CANCEL_BUTTON": "Cancel Processing",
+      "MODE_COMPLETE": "Complete mode: watch after full processing",
+      "MODE_LIVE": "Live preview: watch frames while processing",
+      "LIVE_HINT": "Live preview of enhanced frames (output video will appear when done)"
     }
   },
   "ERRORS": {
@@ -243,7 +287,7 @@
     },
     "EXCEPTION_ERROR": {
       "TITLE": "Exception Error",
-      "DESCRIPTION": "Upscayl encountered an error. Possibly, the upscayl binary failed to execute the commands properly. Try checking the logs to see if you get any information. You can post an issue on Upscayl's GitHub repository for more help."
+      "DESCRIPTION": "图昇 encountered an error. Possibly, the upscayl binary failed to execute the commands properly. Try checking the logs to see if you get any information. You can post an issue on 图昇's GitHub repository for more help."
     },
     "GENERIC_ERROR": {
       "TITLE": "Error"
@@ -266,8 +310,8 @@
       "TITLE": "Metadata Copy Error",
       "DESCRIPTION": "Could not copy metadata from the original image to the generated image. ({data})"
     },
-    "OPEN_DOCS_TITLE": "Open Docs",
-    "OPEN_DOCS_BUTTON_TITLE": "Troubleshoot"
+    "OPEN_DOCS_TITLE": "加入交流群反馈问题",
+    "OPEN_DOCS_BUTTON_TITLE": "💬 进群求助"
   },
   "WARNING": {
     "GENERIC_WARNING": {
@@ -294,7 +338,7 @@
     "GET_STARTED_BUTTON_TITLE": "Get Started",
     "SETTINGS_NOTE": "You can always change these settings later.",
     "STEP_1": {
-      "TITLE": "Welcome to Upscayl 🎉",
+      "TITLE": "Welcome to 图昇 🎉",
       "DESCRIPTION": "Let's get you started with a few quick steps."
     },
     "STEP_2": {
@@ -302,12 +346,12 @@
       "DESCRIPTION": "Configure your initial settings."
     },
     "STEP_3": {
-      "TITLE": "How do I use Upscayl? 🚀",
+      "TITLE": "How do I use 图昇? 🚀",
       "DESCRIPTION": "Watch this short video to learn about the new features."
     },
     "STEP_4": {
       "TITLE": "You're All Set! 🎉",
-      "DESCRIPTION": "You're ready to start upscaling images with Upscayl!"
+      "DESCRIPTION": "You're ready to start upscaling images with 图昇!"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "TITLE": "Upscayl",
+  "TITLE": "图昇",
   "INTRO": "Giới thiệu Upscayl Cloud!",
   "HEADER": {
     "GITHUB_BUTTON_TITLE": "Star chúng tôi trên GitHub 😁",
@@ -13,7 +13,9 @@
   },
   "SETTINGS": {
     "TITLE": "Cài đặt",
-    "CHANGE_LANGUAGE": { "TITLE": "Thay đổi ngôn ngữ" },
+    "CHANGE_LANGUAGE": {
+      "TITLE": "Thay đổi ngôn ngữ"
+    },
     "IMAGE_COMPRESSION": {
       "TITLE": "Nén hình ảnh",
       "DESCRIPTION": "Nén PNG là không mất mát, vì vậy có thể không giảm kích thước tệp một cách đáng kể và các giá trị nén cao hơn có thể ảnh hưởng đến hiệu suất. Nén JPG và WebP là có mất mát."
@@ -35,7 +37,7 @@
     },
     "GPU_ID_INPUT": {
       "TITLE": "ID GPU",
-      "DESCRIPTION": "Vui lòng đọc Tài liệu Upscayl để biết thêm thông tin.",
+      "DESCRIPTION": "Vui lòng đọc Tài liệu 图昇 để biết thêm thông tin.",
       "ADDITIONAL_DESCRIPTION": "Kích hoạt chế độ hiệu suất trên Windows để có kết quả tốt hơn."
     },
     "IMAGE_FORMAT": {
@@ -47,14 +49,14 @@
     "COPY_METADATA": {
       "TITLE": "SAO CHÉP METADATA ẢNH",
       "DESCRIPTION": "Giữ metadata gốc của ảnh (EXIF) trong ảnh đã được nâng cao.",
-      "SUGGEST_JPG_TITLE": "Đề Xuất Thay Đổi Định Dạng", 
+      "SUGGEST_JPG_TITLE": "Đề Xuất Thay Đổi Định Dạng",
       "SUGGEST_JPG_DESCRIPTION": "Để có khả năng tương thích metadata tốt hơn trên các hệ thống khác nhau, chúng tôi khuyên bạn nên sử dụng định dạng JPG. Bạn có muốn thay đổi không?",
       "CHANGE_TO_JPG": "Chuyển sang JPG",
       "KEEP_CURRENT_FORMAT": "Giữ {format}"
     },
     "IMAGE_SCALE": {
       "TITLE": "Tỷ lệ Hình ảnh",
-      "DESCRIPTION": "Bất kỳ tỷ lệ nào trên 4X (ngoại trừ 16X Double Upscayl) chỉ thay đổi kích thước hình ảnh mà không sử dụng tăng cường AI.",
+      "DESCRIPTION": "Bất kỳ tỷ lệ nào trên 4X (ngoại trừ 16X Double 图昇) chỉ thay đổi kích thước hình ảnh mà không sử dụng tăng cường AI.",
       "WARNING": "Bất kỳ tỷ lệ nào trên 5X có thể gây ra vấn đề về hiệu suất trên một số thiết bị!",
       "ADDITIONAL_WARNING": "Điều này có thể gây ra vấn đề về hiệu suất trên một số thiết bị!"
     },
@@ -65,11 +67,11 @@
     },
     "OVERWRITE_TOGGLE": {
       "TITLE": "GHI ĐÈ UPSCALE TRƯỚC ĐÓ",
-      "DESCRIPTION": "Nếu được kích hoạt, Upscayl sẽ xử lý lại hình ảnh thay vì tải nó trực tiếp."
+      "DESCRIPTION": "Nếu được kích hoạt, 图昇 sẽ xử lý lại hình ảnh thay vì tải nó trực tiếp."
     },
     "RESET_SETTINGS": {
       "BUTTON_TITLE": "ĐẶT LẠI UPSCAYL",
-      "ALERT": "Upscayl đã được đặt lại. Vui lòng khởi động lại ứng dụng."
+      "ALERT": "图昇 đã được đặt lại. Vui lòng khởi động lại ứng dụng."
     },
     "SAVE_OUTPUT_FOLDER": {
       "TITLE": "LƯU THƯ MỤC ĐẦU RA",
@@ -81,7 +83,7 @@
     },
     "ENABLE_CONTRIBUTION": {
       "TITLE": "GIÚP CẢI THIỆN UPSCAYL",
-      "DESCRIPTION": "Nếu được kích hoạt, Upscayl sẽ thu thập dữ liệu sử dụng ẩn danh để cải thiện giao diện và các tính năng của ứng dụng."
+      "DESCRIPTION": "Nếu được kích hoạt, 图昇 sẽ thu thập dữ liệu sử dụng ẩn danh để cải thiện giao diện và các tính năng của ứng dụng."
     },
     "THEME": {
       "TITLE": "CHỦ ĐỀ UPSCAYL"
@@ -95,11 +97,11 @@
     },
     "TURN_OFF_NOTIFICATIONS": {
       "TITLE": "TẮT THÔNG BÁO",
-      "DESCRIPTION": "Nếu được kích hoạt, Upscayl sẽ không gửi bất kỳ thông báo hệ thống nào về sự thành công hoặc thất bại."
+      "DESCRIPTION": "Nếu được kích hoạt, 图昇 sẽ không gửi bất kỳ thông báo hệ thống nào về sự thành công hoặc thất bại."
     },
     "SUPPORT": {
       "TITLE": "Có gặp vấn đề?",
-      "DOCS_BUTTON_TITLE": "🙏 NHẬN HỖ TRỢ",
+      "DOCS_BUTTON_TITLE": "💬 加入交流群",
       "EMAIL_BUTTON_TITLE": "📧 GỬI EMAIL CHO NHÀ PHÁT TRIỂN"
     },
     "TTA_MODE": {
@@ -108,13 +110,24 @@
     },
     "SYSTEM_INFO": {
       "TITLE": "Thông tin Hệ thống"
+    },
+    "GROUP_SUPPORT": "Support",
+    "GROUP_APPEARANCE": "Appearance",
+    "GROUP_IMAGE": "Image Processing",
+    "GROUP_OUTPUT": "Output Behavior",
+    "GROUP_ADVANCED": "Advanced",
+    "GROUP_ABOUT": "About",
+    "SOURCE_CODE": {
+      "TITLE": "License & Source Code",
+      "DESCRIPTION": "This app is open-sourced under AGPL-3.0. You can obtain the full corresponding source code for free.",
+      "LINK": "Get Source Code"
     }
   },
   "APP": {
-    "TITLE": "Upscayl",
+    "TITLE": "图昇",
     "BATCH_MODE": {
-      "TITLE": "Batch Upscayl",
-      "DESCRIPTION": "Điều này sẽ cho phép bạn Upscayl tất cả các tệp trong một thư mục cùng một lúc"
+      "TITLE": "Batch 图昇",
+      "DESCRIPTION": "Điều này sẽ cho phép bạn 图昇 tất cả các tệp trong một thư mục cùng một lúc"
     },
     "FILE_SELECTION": {
       "TITLE": "Bước 1",
@@ -156,16 +169,32 @@
         "high-fidelity-4x": {
           "NAME": "Độ trung thực cao",
           "DESCRIPTION": "Dành cho tất cả các loại hình ảnh với sự tập trung vào chi tiết thực tế và kết cấu mượt mà."
+        },
+        "4xHFA2k": {
+          "NAME": "Anime Enhance 4x",
+          "DESCRIPTION": "High-quality anime/illustration model by Phhofm. Crisp lines and clean colors — the best choice for 2D artwork."
+        },
+        "4xLSDIRCompactC3": {
+          "NAME": "Photo Fast 4x",
+          "DESCRIPTION": "Lightweight Compact architecture, several times faster than regular models. Great for quick real-photo enhancement."
+        },
+        "RealESRGAN_General_x4_v3": {
+          "NAME": "General Fast 4x",
+          "DESCRIPTION": "Official lightweight Real-ESRGAN model. Small and fast — a solid balanced choice for everyday images."
+        },
+        "realesr-animevideov3-x4": {
+          "NAME": "Anime Ultrafast 4x",
+          "DESCRIPTION": "Official Real-ESRGAN anime model (trained on animation frames). Ultra small and fast — ideal for anime images."
         }
       }
     },
     "DOUBLE_UPSCAYL": {
-      "TITLE": "Double Upscayl",
-      "DESCRIPTION": "Kích hoạt tùy chọn này để chạy Upscayl hai lần trên một hình ảnh. Lưu ý rằng điều này có thể làm tăng đáng kể thời gian xử lý và có thể gây ra vấn đề hiệu suất cho các tỷ lệ lớn hơn 4X."
+      "TITLE": "Double 图昇",
+      "DESCRIPTION": "Kích hoạt tùy chọn này để chạy 图昇 hai lần trên một hình ảnh. Lưu ý rằng điều này có thể làm tăng đáng kể thời gian xử lý và có thể gây ra vấn đề hiệu suất cho các tỷ lệ lớn hơn 4X."
     },
     "OUTPUT_PATH_SELECTION": {
       "TITLE": "Bước 3",
-      "MAC_APP_STORE_ALERT": "Do các hạn chế bảo mật của MacOS App Store, Upscayl yêu cầu bạn chọn một thư mục đầu ra mỗi lần bạn khởi động nó.\n\nĐể tránh điều này, bạn có thể lưu một thư mục đầu ra mặc định một cách vĩnh viễn trong tab 'Cài đặt' của Upscayl.",
+      "MAC_APP_STORE_ALERT": "Do các hạn chế bảo mật của MacOS App Store, 图昇 yêu cầu bạn chọn một thư mục đầu ra mỗi lần bạn khởi động nó.\n\nĐể tránh điều này, bạn có thể lưu một thư mục đầu ra mặc định một cách vĩnh viễn trong tab 'Cài đặt' của 图昇.",
       "NOT_SELECTED": "Chưa chọn",
       "DEFAULT_IMG_PATH": "Mặc định là Đường dẫn của Hình ảnh",
       "DEFAULT_FOLDER_PATH": "Mặc định là Đường dẫn của Thư mục",
@@ -173,28 +202,28 @@
     },
     "SCALE_SELECTION": {
       "TITLE": "Bước 4",
-      "FROM_TITLE": "Upscayl từ ",
+      "FROM_TITLE": "图昇 từ ",
       "TO_TITLE": " đến ",
       "NO_OUTPUT_FOLDER_ALERT": "Vui lòng chọn một thư mục đầu ra trước",
-      "START_BUTTON_TITLE": "Upscayl 🚀",
-      "IN_PROGRESS_BUTTON_TITLE": "Đang tiến hành Upscayl ⏳"
+      "START_BUTTON_TITLE": "图昇 🚀",
+      "IN_PROGRESS_BUTTON_TITLE": "Đang tiến hành 图昇 ⏳"
     },
     "MORE_OPTIONS_DRAWER": {
       "RESET_BUTTON_TITLE": "Đặt Lại Hình Ảnh",
       "LENS_VIEW_TITLE": "Chế độ Ống kính",
       "SLIDER_VIEW_TITLE": "Chế độ Trượt",
       "ZOOM_AMOUNT_TITLE": "Số lượng Phóng to",
-      "TOTAL_UPSCAYLS": "Tổng số Upscayls",
-      "TOTAL_BATCH_UPSCAYLS": "Tổng số Batch Upscayls",
-      "TOTAL_IMAGE_UPSCAYLS": "Tổng số Upscayls Hình Ảnh",
-      "TOTAL_DOUBLE_UPSCAYLS": "Tổng số Double Upscayls",
-      "AVERAGE_UPSCAYL_TIME": "Thời gian Upscayl Trung Bình",
-      "LAST_UPSCAYL_DURATION": "Thời gian Upscayl Cuối Cùng",
+      "TOTAL_UPSCAYLS": "Tổng số 图昇s",
+      "TOTAL_BATCH_UPSCAYLS": "Tổng số Batch 图昇s",
+      "TOTAL_IMAGE_UPSCAYLS": "Tổng số 图昇s Hình Ảnh",
+      "TOTAL_DOUBLE_UPSCAYLS": "Tổng số Double 图昇s",
+      "AVERAGE_UPSCAYL_TIME": "Thời gian 图昇 Trung Bình",
+      "LAST_UPSCAYL_DURATION": "Thời gian 图昇 Cuối Cùng",
       "LAST_USED_AT": "Lần Cuối Sử Dụng Tại"
     },
     "PROGRESS_BAR": {
-      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "Batch Upscayl Đang Tiến Hành:",
-      "IN_PROGRESS_TITLE": "Đang thực hiện phép màu Upscayl...",
+      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "Batch 图昇 Đang Tiến Hành:",
+      "IN_PROGRESS_TITLE": "Đang thực hiện phép màu 图昇...",
       "STOP_BUTTON_TITLE": "DỪNG"
     },
     "RESET_BUTTON_TITLE": "Đặt Lại",
@@ -209,19 +238,34 @@
       "PROCESSING_TITLE": "Đang xử lý hình ảnh...",
       "SCALING_CONVERTING_TITLE": "Đang thay đổi kích thước và chuyển đổi hình ảnh...",
       "WAIT_TITLE": "Chờ một chút...",
-      "SUCCESS_TITLE": "Upscayl Thành Công!",
+      "SUCCESS_TITLE": "图昇 Thành Công!",
       "BATCH": {
         "SELECTED_FOLDER_TITLE": "Thư mục đã chọn:",
         "DONE_TITLE": "Tất cả đã xong!",
-        "OPEN_UPSCAYLED_FOLDER_TITLE": "Mở Thư mục Upscayled"
+        "OPEN_UPSCAYLED_FOLDER_TITLE": "Mở Thư mục 图昇ed"
       }
     },
     "SLIDER": {
       "ORIGINAL_TITLE": "Gốc",
-      "UPSCAYLED_TITLE": "Đã Upscayl"
+      "UPSCAYLED_TITLE": "Đã 图昇"
     },
     "DIALOG_BOX": {
       "CLOSE": "Đóng"
+    },
+    "VIDEO": {
+      "TAB_TITLE": "Video",
+      "EMPTY_DESC": "Choose or drop an MP4, MKV or WEBM video, then click the button on the left to start.",
+      "SELECT_TITLE": "Select Video",
+      "SELECT_BUTTON": "Select Video File",
+      "MODEL_TITLE": "Select Model",
+      "OUTPUT_TITLE": "Select Output Folder",
+      "OUTPUT_BUTTON": "Select Output Folder",
+      "START_TITLE": "Enhance Video",
+      "START_BUTTON": "Enhance Video",
+      "CANCEL_BUTTON": "Cancel Processing",
+      "MODE_COMPLETE": "Complete mode: watch after full processing",
+      "MODE_LIVE": "Live preview: watch frames while processing",
+      "LIVE_HINT": "Live preview of enhanced frames (output video will appear when done)"
     }
   },
   "ERRORS": {
@@ -243,7 +287,7 @@
     },
     "EXCEPTION_ERROR": {
       "TITLE": "Lỗi Ngoại lệ",
-      "DESCRIPTION": "Upscayl gặp lỗi. Có thể, nhị phân Upscayl không thực hiện các lệnh đúng cách. Hãy kiểm tra nhật ký để xem bạn có thông tin gì không. Bạn có thể đăng vấn đề trên kho lưu trữ GitHub của Upscayl để được giúp đỡ thêm."
+      "DESCRIPTION": "图昇 gặp lỗi. Có thể, nhị phân 图昇 không thực hiện các lệnh đúng cách. Hãy kiểm tra nhật ký để xem bạn có thông tin gì không. Bạn có thể đăng vấn đề trên kho lưu trữ GitHub của 图昇 để được giúp đỡ thêm."
     },
     "GENERIC_ERROR": {
       "TITLE": "Lỗi"
@@ -263,11 +307,11 @@
       "DESCRIPTION": "Vui lòng chọn một hình ảnh để tăng cường"
     },
     "METADATA_ERROR": {
-      "TITLE": "Lỗi Sao Chép Metadata", 
+      "TITLE": "Lỗi Sao Chép Metadata",
       "DESCRIPTION": "Không thể sao chép metadata từ ảnh gốc sang ảnh đã tạo. ({data})"
     },
-    "OPEN_DOCS_TITLE": "Mở Tài liệu",
-    "OPEN_DOCS_BUTTON_TITLE": "Khắc phục sự cố"
+    "OPEN_DOCS_TITLE": "加入交流群反馈问题",
+    "OPEN_DOCS_BUTTON_TITLE": "💬 进群求助"
   },
   "WARNING": {
     "GENERIC_WARNING": {
@@ -277,7 +321,7 @@
       "TITLE": "Cảnh báo về Metadata",
       "DESCRIPTION": "Trên một số hệ thống, metadata có thể không hiển thị trong các định dạng khác ngoài JPG. Sử dụng các công cụ chuyên dụng để xem metadata nếu cần."
     }
-  },    
+  },
   "UPSCAYL_CLOUD": {
     "COMING_SOON": "Sẽ ra mắt sớm!",
     "CATCHY_PHRASE_1": "Không còn lỗi, vấn đề phần cứng, thỏa hiệp chất lượng hoặc thời gian tải lâu!",
@@ -294,7 +338,7 @@
     "GET_STARTED_BUTTON_TITLE": "Bắt đầu",
     "SETTINGS_NOTE": "Bạn luôn có thể thay đổi các cài đặt này sau.",
     "STEP_1": {
-      "TITLE": "Chào mừng đến với Upscayl 🎉",
+      "TITLE": "Chào mừng đến với 图昇 🎉",
       "DESCRIPTION": "Hãy để chúng tôi giúp bạn bắt đầu với một vài bước nhanh chóng."
     },
     "STEP_2": {
@@ -302,12 +346,12 @@
       "DESCRIPTION": "Cấu hình cài đặt ban đầu của bạn."
     },
     "STEP_3": {
-      "TITLE": "Làm thế nào để sử dụng Upscayl? 🚀",
+      "TITLE": "Làm thế nào để sử dụng 图昇? 🚀",
       "DESCRIPTION": "Xem video ngắn này để tìm hiểu về các tính năng mới."
     },
     "STEP_4": {
       "TITLE": "Bạn đã sẵn sàng! 🎉",
-      "DESCRIPTION": "Bạn đã sẵn sàng để bắt đầu tăng cường hình ảnh với Upscayl!"
+      "DESCRIPTION": "Bạn đã sẵn sàng để bắt đầu tăng cường hình ảnh với 图昇!"
     }
   }
 }

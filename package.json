@@ -2,11 +2,9 @@
   "name": "upscayl",
   "private": true,
   "version": "2.15.0",
-  "productName": "Upscayl",
+  "productName": "图昇",
   "author": {
-    "name": "Nayam Amarshe",
-    "email": "nayam.emikx@aleeas.com",
-    "url": "https://github.com/NayamAmarshe"
+    "name": "拾光"
   },
   "homepage": "https://github.com/TGS963/upscayl",
   "contributors": [
@@ -23,7 +21,7 @@
   ],
   "email": "nayam.emikx@aleeas.com",
   "license": "AGPL-3.0",
-  "description": "Upscayl - Free and Open Source AI Image Upscaler",
+  "description": "图昇 - 免费开源 AI 图像放大工具（基于 Upscayl 二次开发）",
   "keywords": [
     "AI",
     "Upscaler",
@@ -42,7 +40,7 @@
     "build": "tsc && npm run validate-schema && next build renderer",
     "tsc": "tsc",
     "pack-app": "tsc && npm run build && electron-builder --dir",
-    "dist": "tsc && npm run build && cross-env DEBUG=* electron-builder",
+    "dist": "npm run protect-secrets && tsc && npm run build && npm run obfuscate-main && cross-env DEBUG=* electron-builder",
     "dist:appimage": "tsc && npm run build && cross-env DEBUG=* electron-builder build -l AppImage",
     "dist:flatpak": "tsc && npm run build && cross-env DEBUG=* electron-builder build -l flatpak",
     "dist:deb": "tsc && npm run build && cross-env DEBUG=* electron-builder build -l deb",
@@ -57,7 +55,7 @@
     "dist:mac-arm64": "tsc && npm run build && electron-builder --mac --arm64",
     "dist:mas": "npm run enable-store && tsc && npm run build && electron-builder --mac mas --universal -c mas.json && npm run disable-store",
     "dist:mas-dev": "npm run enable-store && tsc && npm run build && electron-builder --mac mas-dev --universal -c mas-dev.json && npm run disable-store",
-    "dist:win": "tsc && npm run build && electron-builder --win",
+    "dist:win": "npm run protect-secrets && tsc && npm run build && npm run obfuscate-main && electron-builder --win",
     "dist:linux": "tsc && npm run build && electron-builder --linux",
     "publish-app": "tsc && npm run build && electron-builder -wlm --publish always",
     "publish-linux-app": "tsc && npm run build && electron-builder -l --publish always",
@@ -68,11 +66,13 @@
     "dist:appstore": "CSC_KEY_PASSWORD=$PASSWORD CSC_LINK=$(openssl base64 -in $CERTIFICATE_PATH) npm run dist:mac-mas",
     "enable-store": "sed -i '' -e 's/APP_STORE_BUILD: false,/APP_STORE_BUILD: true,/' common/feature-flags.ts",
     "disable-store": "sed -i '' -e 's/APP_STORE_BUILD: true,/APP_STORE_BUILD: false,/' common/feature-flags.ts",
-    "validate-schema": "node scripts/validate-schema.js"
+    "validate-schema": "node scripts/validate-schema.js",
+    "protect-secrets": "node scripts/protect-secrets.js",
+    "obfuscate-main": "node scripts/obfuscate-main.js"
   },
   "build": {
-    "productName": "Upscayl",
-    "appId": "org.upscayl.Upscayl",
+    "productName": "图昇",
+    "appId": "com.tusheng.tusheng",
     "artifactName": "${name}-${version}-${os}.${ext}",
     "afterSign": "./notarize.js",
     "asar": true,
@@ -173,10 +173,10 @@
         "deb",
         "rpm"
       ],
-      "maintainer": "Nayam Amarshe <simplelogin-newsletter.j1zez@aleeas.com>",
+      "maintainer": "拾光 <tusheng@users.noreply.github.com>",
       "category": "Graphics;2DGraphics;RasterGraphics;ImageProcessing;",
       "synopsis": "AI Image Upscaler",
-      "description": "Free and Open Source AI Image Upscaler",
+      "description": "图昇 - 免费开源 AI 图像放大工具（基于 Upscayl 二次开发）",
       "icon": "resources/icons/"
     },
     "win": {
@@ -215,6 +215,7 @@
     "daisyui": "^4.12.23",
     "electron": "^33.2.1",
     "electron-builder": "^25.1.8",
+    "javascript-obfuscator": "^5.12.0",
     "next": "^15.2.4",
     "postcss": "^8.4.49",
     "prettier": "^3.4.2",
@@ -241,6 +242,7 @@
     "electron-updater": "^6.3.9",
     "eslint-config-next": "^14.2.7",
     "exiftool-vendored": "^29.3.0",
+    "ffmpeg-static": "^5.3.0",
     "firebase": "^11.1.0",
     "gray-matter": "^4.0.3",
     "jotai": "^2.11.0",

@@ -1,5 +1,5 @@
 {
-  "TITLE": "Upscayl",
+  "TITLE": "图昇",
   "INTRO": "Presentem Upscayl Cloud!",
   "HEADER": {
     "GITHUB_BUTTON_TITLE": "Doneu-nos una estrela en GitHub 😁",
@@ -37,7 +37,7 @@
     },
     "GPU_ID_INPUT": {
       "TITLE": "ID de GPU",
-      "DESCRIPTION": "Llegiu la documentació d'Upscayl per a més informació.",
+      "DESCRIPTION": "Llegiu la documentació d'图昇 per a més informació.",
       "ADDITIONAL_DESCRIPTION": "Habiliteu el mode de rendiment en Windows per a obtindre millors resultats."
     },
     "IMAGE_FORMAT": {
@@ -56,7 +56,7 @@
     },
     "IMAGE_SCALE": {
       "TITLE": "Escala d'imatge",
-      "DESCRIPTION": "Qualsevol cosa per damunt de 4x (excepte 16x Double Upscayl) només redimensiona la imatge i no usa augment amb IA.",
+      "DESCRIPTION": "Qualsevol cosa per damunt de 4x (excepte 16x Double 图昇) només redimensiona la imatge i no usa augment amb IA.",
       "WARNING": "Qualsevol cosa per damunt de 5x pot causar problemes de rendiment en alguns dispositius!",
       "ADDITIONAL_WARNING": "Això pot causar problemes de rendiment en alguns dispositius!"
     },
@@ -67,11 +67,11 @@
     },
     "OVERWRITE_TOGGLE": {
       "TITLE": "SOBREESCRIU L'AUGMENT ANTERIOR",
-      "DESCRIPTION": "Si està habilitat, Upscayl processarà la imatge de nou en lloc de carregar-la directament."
+      "DESCRIPTION": "Si està habilitat, 图昇 processarà la imatge de nou en lloc de carregar-la directament."
     },
     "RESET_SETTINGS": {
       "BUTTON_TITLE": "REINICIA UPSCAYL",
-      "ALERT": "Upscayl s'ha reiniciat. Reinicia l'aplicació."
+      "ALERT": "图昇 s'ha reiniciat. Reinicia l'aplicació."
     },
     "SAVE_OUTPUT_FOLDER": {
       "TITLE": "GUARDA CARPETA D'EIXIDA",
@@ -83,7 +83,7 @@
     },
     "ENABLE_CONTRIBUTION": {
       "TITLE": "AJUDEU A MILLORAR UPSCAYL",
-      "DESCRIPTION": "Si està habilitat, Upscayl recopilarà dades d'ús anònimes per a millorar la interfície i les característiques de l'aplicació."
+      "DESCRIPTION": "Si està habilitat, 图昇 recopilarà dades d'ús anònimes per a millorar la interfície i les característiques de l'aplicació."
     },
     "THEME": {
       "TITLE": "TEMA D'UPSCAYL"
@@ -97,11 +97,11 @@
     },
     "TURN_OFF_NOTIFICATIONS": {
       "TITLE": "DESACTIVA LES NOTIFICACIONS",
-      "DESCRIPTION": "Si està habilitat, Upscayl no enviarà notificacions del sistema quan funcione bé o quan falle."
+      "DESCRIPTION": "Si està habilitat, 图昇 no enviarà notificacions del sistema quan funcione bé o quan falle."
     },
     "SUPPORT": {
       "TITLE": "Teniu problemes?",
-      "DOCS_BUTTON_TITLE": "🙏 OBTÍN AJUDA",
+      "DOCS_BUTTON_TITLE": "💬 加入交流群",
       "EMAIL_BUTTON_TITLE": "📧 CORREU AL DESENROTLLADOR"
     },
     "TTA_MODE": {
@@ -110,10 +110,21 @@
     },
     "SYSTEM_INFO": {
       "TITLE": "Informació del sistema"
+    },
+    "GROUP_SUPPORT": "Support",
+    "GROUP_APPEARANCE": "Appearance",
+    "GROUP_IMAGE": "Image Processing",
+    "GROUP_OUTPUT": "Output Behavior",
+    "GROUP_ADVANCED": "Advanced",
+    "GROUP_ABOUT": "About",
+    "SOURCE_CODE": {
+      "TITLE": "License & Source Code",
+      "DESCRIPTION": "This app is open-sourced under AGPL-3.0. You can obtain the full corresponding source code for free.",
+      "LINK": "Get Source Code"
     }
   },
   "APP": {
-    "TITLE": "Upscayl",
+    "TITLE": "图昇",
     "BATCH_MODE": {
       "TITLE": "Augment per lots",
       "DESCRIPTION": "Això vos permetrà augmentar totes les imatges d'una carpeta alhora"
@@ -159,16 +170,32 @@
         "high-fidelity-4x": {
           "NAME": "Alta fidelitat",
           "DESCRIPTION": "Per a tota mena d'imatges amb un enfocament en detalls realistes i textures suaus."
+        },
+        "4xHFA2k": {
+          "NAME": "Anime Enhance 4x",
+          "DESCRIPTION": "High-quality anime/illustration model by Phhofm. Crisp lines and clean colors — the best choice for 2D artwork."
+        },
+        "4xLSDIRCompactC3": {
+          "NAME": "Photo Fast 4x",
+          "DESCRIPTION": "Lightweight Compact architecture, several times faster than regular models. Great for quick real-photo enhancement."
+        },
+        "RealESRGAN_General_x4_v3": {
+          "NAME": "General Fast 4x",
+          "DESCRIPTION": "Official lightweight Real-ESRGAN model. Small and fast — a solid balanced choice for everyday images."
+        },
+        "realesr-animevideov3-x4": {
+          "NAME": "Anime Ultrafast 4x",
+          "DESCRIPTION": "Official Real-ESRGAN anime model (trained on animation frames). Ultra small and fast — ideal for anime images."
         }
       }
     },
     "DOUBLE_UPSCAYL": {
-      "TITLE": "Doble Upscayl",
+      "TITLE": "Doble 图昇",
       "DESCRIPTION": "Habilita esta opció per a realitzar dos augments en una imatge. Tingueu en compte que això pot causar un augment significatiu en el temps de processament i possiblement problemes de rendiment per a escales superiors a 4x."
     },
     "OUTPUT_PATH_SELECTION": {
       "TITLE": "Pas 3",
-      "MAC_APP_STORE_ALERT": "A causa de les restriccions de seguretat de la MacOS App Store, Upscayl requerix que seleccioneu una carpeta d'eixida cada vegada que l'inicieu.\n\nPer a evitar-ho, podeu guardar permanentment una carpeta d'eixida predeterminada en la pestanya 'Configuració' d'Upscayl.",
+      "MAC_APP_STORE_ALERT": "A causa de les restriccions de seguretat de la MacOS App Store, 图昇 requerix que seleccioneu una carpeta d'eixida cada vegada que l'inicieu.\n\nPer a evitar-ho, podeu guardar permanentment una carpeta d'eixida predeterminada en la pestanya 'Configuració' d'图昇.",
       "NOT_SELECTED": "No seleccionat",
       "DEFAULT_IMG_PATH": "Ruta predeterminada de la imatge",
       "DEFAULT_FOLDER_PATH": "Ruta predeterminada de la carpeta",
@@ -179,7 +206,7 @@
       "FROM_TITLE": "Augmentar des de ",
       "TO_TITLE": " a ",
       "NO_OUTPUT_FOLDER_ALERT": "Seleccioneu primer una carpeta d'eixida",
-      "START_BUTTON_TITLE": "Upscayl 🚀",
+      "START_BUTTON_TITLE": "图昇 🚀",
       "IN_PROGRESS_BUTTON_TITLE": "S'està augmentant ⏳"
     },
     "MORE_OPTIONS_DRAWER": {
@@ -197,7 +224,7 @@
     },
     "PROGRESS_BAR": {
       "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "Augment per lots en progrés:",
-      "IN_PROGRESS_TITLE": "S'està fent la màgia d'Upscayl...",
+      "IN_PROGRESS_TITLE": "S'està fent la màgia d'图昇...",
       "STOP_BUTTON_TITLE": "DETÍN"
     },
     "RESET_BUTTON_TITLE": "Restablix",
@@ -225,6 +252,21 @@
     },
     "DIALOG_BOX": {
       "CLOSE": "Tanca"
+    },
+    "VIDEO": {
+      "TAB_TITLE": "Video",
+      "EMPTY_DESC": "Choose or drop an MP4, MKV or WEBM video, then click the button on the left to start.",
+      "SELECT_TITLE": "Select Video",
+      "SELECT_BUTTON": "Select Video File",
+      "MODEL_TITLE": "Select Model",
+      "OUTPUT_TITLE": "Select Output Folder",
+      "OUTPUT_BUTTON": "Select Output Folder",
+      "START_TITLE": "Enhance Video",
+      "START_BUTTON": "Enhance Video",
+      "CANCEL_BUTTON": "Cancel Processing",
+      "MODE_COMPLETE": "Complete mode: watch after full processing",
+      "MODE_LIVE": "Live preview: watch frames while processing",
+      "LIVE_HINT": "Live preview of enhanced frames (output video will appear when done)"
     }
   },
   "ERRORS": {
@@ -246,7 +288,7 @@
     },
     "EXCEPTION_ERROR": {
       "TITLE": "Error d'excepció",
-      "DESCRIPTION": "Upscayl ha trobat un error. És possible que el binari d'Upscayl no haja executat les ordes correctament. Intenteu revisar els registres per a veure si obteniu alguna informació. Podeu publicar un problema en el repositori de GitHub d'Upscayl per a obtindre més ajuda."
+      "DESCRIPTION": "图昇 ha trobat un error. És possible que el binari d'图昇 no haja executat les ordes correctament. Intenteu revisar els registres per a veure si obteniu alguna informació. Podeu publicar un problema en el repositori de GitHub d'图昇 per a obtindre més ajuda."
     },
     "GENERIC_ERROR": {
       "TITLE": "Error"
@@ -269,8 +311,8 @@
       "TITLE": "Error de còpia de metadades",
       "DESCRIPTION": "No s'han pogut copiar les metadades de la imatge original a la imatge generada. ({data})"
     },
-    "OPEN_DOCS_TITLE": "Obri documentació",
-    "OPEN_DOCS_BUTTON_TITLE": "Soluciona problemes"
+    "OPEN_DOCS_TITLE": "加入交流群反馈问题",
+    "OPEN_DOCS_BUTTON_TITLE": "💬 进群求助"
   },
   "WARNING": {
     "GENERIC_WARNING": {
@@ -297,7 +339,7 @@
     "GET_STARTED_BUTTON_TITLE": "Comença",
     "SETTINGS_NOTE": "Sempre podeu canviar estos ajustaments més tard.",
     "STEP_1": {
-      "TITLE": "Benvinguts a Upscayl 🎉",
+      "TITLE": "Benvinguts a 图昇 🎉",
       "DESCRIPTION": "Començarem amb uns pocs passos ràpids."
     },
     "STEP_2": {
@@ -305,12 +347,12 @@
       "DESCRIPTION": "Configureu els vostres ajustaments inicials."
     },
     "STEP_3": {
-      "TITLE": "Com use Upscayl? 🚀",
+      "TITLE": "Com use 图昇? 🚀",
       "DESCRIPTION": "Mireu este vídeo breu per a aprendre sobre les noves característiques."
     },
     "STEP_4": {
       "TITLE": "Tot llest! 🎉",
-      "DESCRIPTION": "Esteu llestos per a començar a augmentar imatges amb Upscayl!"
+      "DESCRIPTION": "Esteu llestos per a començar a augmentar imatges amb 图昇!"
     }
   }
 }

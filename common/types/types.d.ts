@@ -51,3 +51,13 @@ export type BatchUpscaylPayload = {
   ttaMode: boolean;
   copyMetadata: boolean;
 };
+
+export type VideoUpscaylPayload = {
+  videoPath: string;
+  outputPath: string;
+  scale: string;
+  model: string;
+  gpuId: string;
+  tileSize: number;
+  ttaMode: boolean;
+};

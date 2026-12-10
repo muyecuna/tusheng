@@ -26,7 +26,7 @@ const SliderView = ({
     <ReactCompareSlider
       itemOne={
         <>
-          <p className="absolute bottom-1 left-1 rounded-md bg-black p-1 text-sm font-medium text-white opacity-30">
+          <p className="img-overlay-tag bottom-1 left-1 p-1 text-sm font-medium opacity-30">
             {t("APP.SLIDER.ORIGINAL_TITLE")}
           </p>
 
@@ -46,7 +46,7 @@ const SliderView = ({
       }
       itemTwo={
         <>
-          <p className="absolute bottom-1 right-1 rounded-md bg-black p-1 text-sm font-medium text-white opacity-30">
+          <p className="img-overlay-tag bottom-1 right-1 p-1 text-sm font-medium opacity-30">
             {t("APP.SLIDER.UPSCAYLED_TITLE")}
           </p>
           <img

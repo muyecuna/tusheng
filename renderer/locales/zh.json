@@ -1,5 +1,5 @@
 {
-  "TITLE": "Upscayl",
+  "TITLE": "图昇",
   "INTRO": "Upscayl Cloud 隆重登场！",
   "HEADER": {
     "GITHUB_BUTTON_TITLE": "给我们的 GitHub 仓库标星 😁",
@@ -13,7 +13,9 @@
   },
   "SETTINGS": {
     "TITLE": "设置",
-    "CHANGE_LANGUAGE": { "TITLE": "更改语言" },
+    "CHANGE_LANGUAGE": {
+      "TITLE": "更改语言"
+    },
     "IMAGE_COMPRESSION": {
       "TITLE": "图片压缩",
       "DESCRIPTION": "PNG 压缩是无损的，因此可能不会显著减少文件大小，而更高的压缩比值可能会影响性能。JPG 和 WebP 压缩是有损的。"
@@ -35,7 +37,7 @@
     },
     "GPU_ID_INPUT": {
       "TITLE": "GPU ID",
-      "DESCRIPTION": "请阅读 Upscayl 文档 Wiki 来了解更多信息。",
+      "DESCRIPTION": "请阅读 图昇 文档 Wiki 来了解更多信息。",
       "ADDITIONAL_DESCRIPTION": "在 Windows 上启用性能模式以获得更好的效果。"
     },
     "IMAGE_FORMAT": {
@@ -65,11 +67,11 @@
     },
     "OVERWRITE_TOGGLE": {
       "TITLE": "覆盖之前的结果",
-      "DESCRIPTION": "启用后，Upscayl 将重新处理图片，不直接加载之前的结果。"
+      "DESCRIPTION": "启用后，图昇 将重新处理图片，不直接加载之前的结果。"
     },
     "RESET_SETTINGS": {
-      "BUTTON_TITLE": "重置 Upscayl",
-      "ALERT": "Upscayl 已被重置，请重新启动应用程序。"
+      "BUTTON_TITLE": "重置 图昇",
+      "ALERT": "图昇 已被重置，请重新启动应用程序。"
     },
     "SAVE_OUTPUT_FOLDER": {
       "TITLE": "保存输出文件夹",
@@ -80,8 +82,8 @@
       "DESCRIPTION": "启用后，应用程序将检查更新并通知你。"
     },
     "ENABLE_CONTRIBUTION": {
-      "TITLE": "帮助改进Upscayl",
-      "DESCRIPTION": "启用后，Upscayl 将收集匿名使用数据以改进应用程序界面和功能。"
+      "TITLE": "帮助改进图昇",
+      "DESCRIPTION": "启用后，图昇 将收集匿名使用数据以改进应用程序界面和功能。"
     },
     "THEME": {
       "TITLE": "主题"
@@ -95,11 +97,11 @@
     },
     "TURN_OFF_NOTIFICATIONS": {
       "TITLE": "关闭通知",
-      "DESCRIPTION": "启用后，Upscayl 将不会发送任何有关图像处理的系统通知。"
+      "DESCRIPTION": "启用后，图昇 将不会发送任何有关图像处理的系统通知。"
     },
     "SUPPORT": {
       "TITLE": "有问题吗？",
-      "DOCS_BUTTON_TITLE": "🙏 获取帮助",
+      "DOCS_BUTTON_TITLE": "💬 加入交流群",
       "EMAIL_BUTTON_TITLE": "📧 联系开发者"
     },
     "TTA_MODE": {
@@ -108,10 +110,21 @@
     },
     "SYSTEM_INFO": {
       "TITLE": "系统信息"
+    },
+    "GROUP_SUPPORT": "交流反馈",
+    "GROUP_APPEARANCE": "外观",
+    "GROUP_IMAGE": "图像处理",
+    "GROUP_OUTPUT": "输出行为",
+    "GROUP_ADVANCED": "高级选项",
+    "GROUP_ABOUT": "关于",
+    "SOURCE_CODE": {
+      "TITLE": "开源许可与源码",
+      "DESCRIPTION": "本应用基于 AGPL-3.0 开源，你可以免费获取对应的完整源码。",
+      "LINK": "获取源码"
     }
   },
   "APP": {
-    "TITLE": "Upscayl",
+    "TITLE": "图昇",
     "BATCH_MODE": {
       "TITLE": "批量",
       "DESCRIPTION": "一次性对文件夹中的所有文件进行升图操作"
@@ -156,16 +169,32 @@
         "high-fidelity-4x": {
           "NAME": "高保真",
           "DESCRIPTION": "适用于各种图像，注重真实细节和平滑纹理。"
+        },
+        "4xHFA2k": {
+          "NAME": "动漫增强 4x",
+          "DESCRIPTION": "Phhofm 出品的动漫/插画高质量模型，线条锐利、色块干净，二次元图片首选。"
+        },
+        "4xLSDIRCompactC3": {
+          "NAME": "照片快速 4x",
+          "DESCRIPTION": "轻量 Compact 架构模型，处理速度数倍于常规模型，适合快速增强真实照片。"
+        },
+        "RealESRGAN_General_x4_v3": {
+          "NAME": "通用快速 4x",
+          "DESCRIPTION": "Real-ESRGAN 官方轻量通用模型，体积小速度快，日常图片的均衡选择。"
+        },
+        "realesr-animevideov3-x4": {
+          "NAME": "动漫极速 4x",
+          "DESCRIPTION": "Real-ESRGAN 官方动漫模型（以动画帧训练），极小体积极速推理，动漫图片增强首选。"
         }
       }
     },
     "DOUBLE_UPSCAYL": {
       "TITLE": "双重升图",
-      "DESCRIPTION": "启用后，Upscayl 会对自己的输出再次增强。请注意，这可能会显著拖慢处理速度，导致性能问题。当增强比例超过 4X 时, 该问题会更加明显。"
+      "DESCRIPTION": "启用后，图昇 会对自己的输出再次增强。请注意，这可能会显著拖慢处理速度，导致性能问题。当增强比例超过 4X 时, 该问题会更加明显。"
     },
     "OUTPUT_PATH_SELECTION": {
       "TITLE": "第三步",
-      "MAC_APP_STORE_ALERT": "由于 App Store 的安全限制，Upscayl 每次启动时都需要你选择一个输出文件夹。\n\n为避免此情况，你可以在 Upscayl 的设置中选择保存输出文件夹。",
+      "MAC_APP_STORE_ALERT": "由于 App Store 的安全限制，图昇 每次启动时都需要你选择一个输出文件夹。\n\n为避免此情况，你可以在 图昇 的设置中选择保存输出文件夹。",
       "NOT_SELECTED": "未选择",
       "DEFAULT_IMG_PATH": "默认为图片路径",
       "DEFAULT_FOLDER_PATH": "默认为文件夹路径",
@@ -222,6 +251,21 @@
     },
     "DIALOG_BOX": {
       "CLOSE": "关闭"
+    },
+    "VIDEO": {
+      "TAB_TITLE": "视频",
+      "EMPTY_DESC": "选择或拖放 MP4、MKV、WEBM 等视频文件，在左侧点击「增强视频」开始。",
+      "SELECT_TITLE": "选择视频",
+      "SELECT_BUTTON": "选择视频文件",
+      "MODEL_TITLE": "选择模型",
+      "OUTPUT_TITLE": "选择输出文件夹",
+      "OUTPUT_BUTTON": "选择输出文件夹",
+      "START_TITLE": "增强视频",
+      "START_BUTTON": "增强视频",
+      "CANCEL_BUTTON": "取消处理",
+      "MODE_COMPLETE": "完整模式：全部处理完成后观看",
+      "MODE_LIVE": "实时预览：边处理边看增强画面",
+      "LIVE_HINT": "正在实时预览增强画面（处理完成后自动显示输出视频）"
     }
   },
   "ERRORS": {
@@ -243,7 +287,7 @@
     },
     "EXCEPTION_ERROR": {
       "TITLE": "异常错误",
-      "DESCRIPTION": "Upscayl 核心程序遇到未知错误。试试检查日志是否有任何信息。在 GitHub 仓库中提交 issue 以获取更多帮助"
+      "DESCRIPTION": "图昇 核心程序遇到未知错误。试试检查日志是否有任何信息。如需更多帮助，请加入交流群反馈。"
     },
     "GENERIC_ERROR": {
       "TITLE": "错误"
@@ -266,8 +310,8 @@
       "TITLE": "元数据复制错误",
       "DESCRIPTION": "无法将原始图像的元数据复制到生成的图像中。({data})"
     },
-    "OPEN_DOCS_TITLE": "打开文档",
-    "OPEN_DOCS_BUTTON_TITLE": "排除故障"
+    "OPEN_DOCS_TITLE": "加入交流群反馈问题",
+    "OPEN_DOCS_BUTTON_TITLE": "💬 进群求助"
   },
   "WARNING": {
     "GENERIC_WARNING": {
@@ -277,7 +321,7 @@
       "TITLE": "元数据警告",
       "DESCRIPTION": "在某些系统上，JPG 以外的格式可能无法显示元数据。如有需要，请使用专门的工具查看元数据。"
     }
-  },    
+  },
   "UPSCAYL_CLOUD": {
     "COMING_SOON": "即将推出！",
     "CATCHY_PHRASE_1": "该与错误、硬件问题、质量妥协和漫长的等待告别喽！",
@@ -294,7 +338,7 @@
     "GET_STARTED_BUTTON_TITLE": "开始使用",
     "SETTINGS_NOTE": "你可以随时更改这些设置。",
     "STEP_1": {
-      "TITLE": "欢迎使用 Upscayl 🎉",
+      "TITLE": "欢迎使用 图昇 🎉",
       "DESCRIPTION": "让我们通过几个快速步骤来开始吧。"
     },
     "STEP_2": {
@@ -302,12 +346,12 @@
       "DESCRIPTION": "配置你的初始设置。"
     },
     "STEP_3": {
-      "TITLE": "如何使用 Upscayl？ 🚀",
+      "TITLE": "如何使用 图昇？ 🚀",
       "DESCRIPTION": "观看这个简短的视频，了解新功能。"
     },
     "STEP_4": {
       "TITLE": "一切准备就绪！ 🎉",
-      "DESCRIPTION": "你已经准备好使用 Upscayl 来升级图片了！"
+      "DESCRIPTION": "你已经准备好使用 图昇 来升级图片了！"
     }
   }
 }

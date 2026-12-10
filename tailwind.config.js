@@ -41,7 +41,7 @@ module.exports = {
         128: "28rem",
       },
       colors: {
-        border: daisyuiColorObj["primary"],
+        border: daisyuiColorObj["base-300"],
         input: daisyuiColorObj["base-content"],
         ring: daisyuiColorObj["base-content"],
         background: daisyuiColorObj["base-100"],
@@ -99,12 +99,13 @@ module.exports = {
   plugins: [
     require("daisyui"),
     require("tailwindcss-animate"),
-    require("tailwind-scrollbar"),
+    
     require("@tailwindcss/typography"),
   ],
   daisyui: {
     darkTheme: "upscayl",
     themes: [
+      // 经典深色（回退/夜间）
       {
         upscayl: {
           primary: "#334155",
@@ -114,93 +115,137 @@ module.exports = {
           "base-100": "#1e293b",
           "base-200": "#0f172a",
           "base-300": "#020617",
-          "--rounded-btn": "2rem", // border radius rounded-btn utility class, used in buttons and similar element
-          "--rounded-badge": "2rem", // border radius rounded-badge utility class, used in badges and similar
-          "--animation-btn": "0.5s", // duration of animation when you click on button
-          "--animation-input": "0.5s", // duration of animation for inputs like checkbox, toggle, radio, etc
-          "--btn-text-case": "uppercase", // set default text transform for buttons
-          "--btn-focus-scale": "0.95", // scale transform of button when you focus on it
-          "--border-btn": "1px", // border width of buttons
-          "--tab-border": "1px", // border width of tabs
-          "--tab-radius": "0.5rem", // border radius of tabs
+          "--rounded-btn": "2rem",
+          "--rounded-badge": "2rem",
+          "--animation-btn": "0.5s",
+          "--animation-input": "0.5s",
+          "--btn-text-case": "uppercase",
+          "--btn-focus-scale": "0.95",
+          "--border-btn": "1px",
+          "--tab-border": "1px",
+          "--tab-radius": "0.5rem",
         },
       },
-      "light",
-      "dark",
-      "cupcake",
-      "bumblebee",
-      "emerald",
-      "corporate",
-      "synthwave",
-      "retro",
-      "cyberpunk",
-      "valentine",
-      "halloween",
-      "garden",
-      "forest",
-      "aqua",
-      "lofi",
-      "pastel",
-      "fantasy",
-      "wireframe",
-      "black",
-      "luxury",
-      "dracula",
-      "cmyk",
-      "autumn",
-      "business",
-      "acid",
-      "lemonade",
-      "night",
-      "coffee",
-      "winter",
+      // 纸感极简
+      {
+        "upscayl-paper": {
+          primary: "#4f46e5",
+          "primary-content": "#ffffff",
+          secondary: "#7c3aed",
+          "secondary-content": "#ffffff",
+          accent: "#6d5cf6",
+          "accent-content": "#ffffff",
+          neutral: "#3f3f46",
+          "neutral-content": "#fafafa",
+          "base-100": "#f7f7f4",
+          "base-200": "#efefeb",
+          "base-300": "#e3e3df",
+          "base-content": "#1d1d20",
+          success: "#16a34a",
+          warning: "#d97706",
+          error: "#dc2626",
+          info: "#0284c7",
+          "--rounded-btn": "0.75rem",
+          "--rounded-badge": "0.75rem",
+          "--animation-btn": "0.2s",
+          "--animation-input": "0.2s",
+          "--btn-text-case": "none",
+          "--btn-focus-scale": "0.97",
+          "--border-btn": "1px",
+          "--tab-border": "1px",
+          "--tab-radius": "0.5rem",
+        },
+      },
+      // 玻璃拟态
+      {
+        "upscayl-glass": {
+          primary: "#6d5cf6",
+          "primary-content": "#ffffff",
+          secondary: "#c26ad4",
+          "secondary-content": "#ffffff",
+          accent: "#4cc9f0",
+          "accent-content": "#0d1b2a",
+          neutral: "#6a6390",
+          "neutral-content": "#f4f2ff",
+          "base-100": "rgba(255,255,255,0.62)",
+          "base-200": "rgba(255,255,255,0.45)",
+          "base-300": "rgba(235,235,255,0.4)",
+          "base-content": "#221d47",
+          success: "#059669",
+          warning: "#d97706",
+          error: "#e11d48",
+          info: "#0284c7",
+          "--rounded-btn": "1rem",
+          "--rounded-badge": "1rem",
+          "--animation-btn": "0.25s",
+          "--animation-input": "0.25s",
+          "--btn-text-case": "none",
+          "--btn-focus-scale": "0.97",
+          "--border-btn": "1px",
+          "--tab-border": "1px",
+          "--tab-radius": "0.75rem",
+        },
+      },
+      // 新拟态
+      {
+        "upscayl-neu": {
+          primary: "#ff7a59",
+          "primary-content": "#ffffff",
+          secondary: "#ff9d7a",
+          "secondary-content": "#3a241d",
+          accent: "#ff7a59",
+          "accent-content": "#ffffff",
+          neutral: "#8189a0",
+          "neutral-content": "#f2f4fa",
+          "base-100": "#e4e6ee",
+          "base-200": "#dde0e9",
+          "base-300": "#d3d7e2",
+          "base-content": "#333847",
+          success: "#0d9488",
+          warning: "#d97706",
+          error: "#dc2626",
+          info: "#0284c7",
+          "--rounded-btn": "1rem",
+          "--rounded-badge": "1rem",
+          "--animation-btn": "0.2s",
+          "--animation-input": "0.2s",
+          "--btn-text-case": "none",
+          "--btn-focus-scale": "0.97",
+          "--border-btn": "0px",
+          "--tab-border": "0px",
+          "--tab-radius": "0.75rem",
+        },
+      },
+      // 奶油暖色
+      {
+        "upscayl-cream": {
+          primary: "#d96f4e",
+          "primary-content": "#fffdf8",
+          secondary: "#e69a6b",
+          "secondary-content": "#3a3126",
+          accent: "#b0532f",
+          "accent-content": "#fffdf8",
+          neutral: "#8a7c67",
+          "neutral-content": "#f6f1e7",
+          "base-100": "#f6f1e7",
+          "base-200": "#efe9dc",
+          "base-300": "#e5dcc9",
+          "base-content": "#3a3126",
+          success: "#4d7c0f",
+          warning: "#b45309",
+          error: "#b91c1c",
+          info: "#0369a1",
+          "--rounded-btn": "1.125rem",
+          "--rounded-badge": "1.125rem",
+          "--animation-btn": "0.25s",
+          "--animation-input": "0.25s",
+          "--btn-text-case": "none",
+          "--btn-focus-scale": "0.97",
+          "--border-btn": "1px",
+          "--tab-border": "1px",
+          "--tab-radius": "0.75rem",
+        },
+      },
     ],
   },
 };
-
-// @layer base {
-//   :root {
-//     --background: 0 0% 100%;
-//     --foreground: 222.2 84% 4.9%;
-//     --card: 0 0% 100%;
-//     --card-foreground: 222.2 84% 4.9%;
-//     --popover: 0 0% 100%;
-//     --popover-foreground: 222.2 84% 4.9%;
-//     --primary: 222.2 47.4% 11.2%;
-//     --primary-foreground: 210 40% 98%;
-//     --secondary: 210 40% 96.1%;
-//     --secondary-foreground: 222.2 47.4% 11.2%;
-//     --muted: 210 40% 96.1%;
-//     --muted-foreground: 215.4 16.3% 46.9%;
-//     --accent: 210 40% 96.1%;
-//     --accent-foreground: 222.2 47.4% 11.2%;
-//     --destructive: 0 84.2% 60.2%;
-//     --destructive-foreground: 210 40% 98%;
-//     --border: 214.3 31.8% 91.4%;
-//     --input: 214.3 31.8% 91.4%;
-//     --ring: 222.2 84% 4.9%;
-//     --radius: 0.5rem;
-//   }
-
-//   .dark {
-//     --background: 222.2 84% 4.9%;
-//     --foreground: 210 40% 98%;
-//     --card: 222.2 84% 4.9%;
-//     --card-foreground: 210 40% 98%;
-//     --popover: 222.2 84% 4.9%;
-//     --popover-foreground: 210 40% 98%;
-//     --primary: 210 40% 98%;
-//     --primary-foreground: 222.2 47.4% 11.2%;
-//     --secondary: 217.2 32.6% 17.5%;
-//     --secondary-foreground: 210 40% 98%;
-//     --muted: 217.2 32.6% 17.5%;
-//     --muted-foreground: 215 20.2% 65.1%;
-//     --accent: 217.2 32.6% 17.5%;
-//     --accent-foreground: 210 40% 98%;
-//     --destructive: 0 62.8% 30.6%;
-//     --destructive-foreground: 210 40% 98%;
-//     --border: 217.2 32.6% 17.5%;
-//     --input: 217.2 32.6% 17.5%;
-//     --ring: 212.7 26.8% 83.9;
-//   }
-// }

@@ -138,28 +138,28 @@ const LensViewer = ({
       >
         {/* ORIGINAL IMAGE */}
         <div
-          className="relative h-48 w-48 border border-gray-300 bg-cover bg-no-repeat"
+          className="relative h-48 w-48 border border-base-300 bg-cover bg-no-repeat"
           style={{
             backgroundImage: `url(${originalImage})`,
             backgroundPosition: `-${hoverPosition.originalImageMouseX * zoomLevel - 96}px -${hoverPosition.originalImageMouseY * zoomLevel - 96}px`,
             backgroundSize: `${originalImageRef.current?.naturalWidth * zoomLevel}px ${originalImageRef.current?.naturalHeight * zoomLevel}px`,
           }}
         >
-          <span className="absolute bottom-0 w-full bg-black bg-opacity-60 px-2 py-1 text-center text-xs text-white">
+          <span className="img-overlay-tag bottom-0 w-full px-2 py-1 text-center text-xs">
             Original
           </span>
         </div>
         {/* UPSCALED IMAGE */}
         <div
-          className="relative h-48 w-48 border border-gray-300 bg-cover bg-no-repeat"
+          className="relative h-48 w-48 border border-base-300 bg-cover bg-no-repeat"
           style={{
             backgroundImage: `url(${upscaledImage})`,
             backgroundPosition: `-${hoverPosition.originalImageMouseX * zoomLevel - 96}px -${hoverPosition.originalImageMouseY * zoomLevel - 96}px`,
             backgroundSize: `${originalImageRef.current?.naturalWidth * zoomLevel}px ${originalImageRef.current?.naturalHeight * zoomLevel}px`,
           }}
         >
-          <span className="absolute bottom-0 w-full bg-black bg-opacity-60 px-2 py-1 text-center text-xs text-white">
-            Upscayl AI
+          <span className="img-overlay-tag bottom-0 w-full px-2 py-1 text-center text-xs">
+            图昇 AI
           </span>
         </div>
       </div>

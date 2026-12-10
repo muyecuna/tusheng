@@ -100,7 +100,7 @@ const doubleUpscayl = async (event, payload: DoubleUpscaylPayload) => {
         ELECTRON_COMMANDS.UPSCAYL_ERROR,
         "Error upscaling image. Error: " + data,
       );
-    showNotification("Upscayl Failure", "Failed to upscale image!");
+    showNotification("图昇", "图片增强失败！");
     upscayl2.kill();
     return;
   };
@@ -147,7 +147,7 @@ const doubleUpscayl = async (event, payload: DoubleUpscaylPayload) => {
         ELECTRON_COMMANDS.DOUBLE_UPSCAYL_DONE,
         outFile,
       );
-      showNotification("Upscayled", "Image upscayled successfully!");
+      showNotification("图昇", "图片增强完成！");
     }
   };
 
@@ -168,7 +168,7 @@ const doubleUpscayl = async (event, payload: DoubleUpscaylPayload) => {
         ELECTRON_COMMANDS.UPSCAYL_ERROR,
         "Error upscaling image. Error: " + data,
       );
-    showNotification("Upscayl Failure", "Failed to upscale image!");
+    showNotification("图昇", "图片增强失败！");
     upscayl.kill();
     return;
   };

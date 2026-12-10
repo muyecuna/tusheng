@@ -21,6 +21,7 @@ import {
   userStatsAtom,
   ttaModeAtom,
   copyMetadataAtom,
+  appTabAtom,
 } from "../../atoms/user-settings-atom";
 import useLogger from "../hooks/use-logger";
 import {
@@ -41,6 +42,7 @@ import { ELECTRON_COMMANDS } from "@common/electron-commands";
 import useUpscaylVersion from "../hooks/use-upscayl-version";
 import useTranslation from "../hooks/use-translation";
 import UpscaylLogo from "./upscayl-logo";
+import VideoSteps from "./upscayl-tab/video-steps";
 import SidebarToggleButton from "./sidebar-button";
 
 const Sidebar = ({
@@ -75,7 +77,7 @@ const Sidebar = ({
   const [gpuId, setGpuId] = useAtom(gpuIdAtom);
   const [saveImageAs, setSaveImageAs] = useAtom(saveImageAsAtom);
 
-  const [selectedTab, setSelectedTab] = useState(0);
+  const [selectedTab, setSelectedTab] = useAtom(appTabAtom);
   const [showCloudModal, setShowCloudModal] = useState(false);
 
   // ATOMIC STATES
@@ -204,7 +206,7 @@ const Sidebar = ({
       />
 
       <div
-        className={`relative flex h-screen min-w-[350px] max-w-[350px] flex-col bg-base-100 ${showSidebar ? "" : "hidden"}`}
+        className={`relative flex h-screen min-w-[350px] max-w-[350px] flex-col overflow-hidden bg-base-100 ${showSidebar ? "" : "hidden"}`}
       >
         <button
           className="absolute -right-0 top-1/2 z-50 -translate-y-1/2 translate-x-1/2 rounded-full bg-base-100 p-4"
@@ -239,7 +241,9 @@ const Sidebar = ({
           />
         )}
 
-        {selectedTab === 1 && (
+        {selectedTab === 1 && <VideoSteps />}
+
+        {selectedTab === 2 && (
           <SettingsTab
             batchMode={batchMode}
             compression={compression}

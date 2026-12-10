@@ -16,7 +16,6 @@ import { useAtom, useAtomValue } from "jotai";
 import { selectedModelIdAtom } from "@/atoms/user-settings-atom";
 import { customModelIdsAtom } from "@/atoms/models-list-atom";
 import useTranslation from "@/components/hooks/use-translation";
-import posthog from "posthog-js";
 
 const SelectModelDialog = () => {
   const t = useTranslation();
@@ -29,12 +28,6 @@ const SelectModelDialog = () => {
   const handleModelSelect = (model: ModelId | string) => {
     setSelectedModelId(model);
     setOpen(false);
-
-    posthog.capture("model_selected", {
-      $ip: "0.0.0.0",
-      $geoip_disable: true,
-      model,
-    });
   };
 
   const handleZoom = (event: React.MouseEvent, model: ModelId) => {
@@ -76,7 +69,8 @@ const SelectModelDialog = () => {
                     <p className="mb-2 text-left font-normal leading-normal text-base-content/70">
                       {t(`APP.MODEL_SELECTION.MODELS.${modelId}.DESCRIPTION`)}
                     </p>
-                    <div className="relative h-52 w-full overflow-hidden rounded-sm">
+                    {model.comparison && (
+                      <div className="relative h-52 w-full overflow-hidden rounded-sm">
                       <div className="flex h-full w-full">
                         <img
                           src={`public:///model-comparison/${model.id}/before.webp`}
@@ -92,10 +86,10 @@ const SelectModelDialog = () => {
                       <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
                         <div className="h-full w-px bg-white opacity-50"></div>
                       </div>
-                      <div className="absolute bottom-2 left-2 rounded bg-black bg-opacity-50 px-1 text-xs text-white">
+                      <div className="img-overlay-tag bottom-2 left-2 px-1 text-xs">
                         {t("APP.MODEL_SELECTION.BEFORE")}
                       </div>
-                      <div className="absolute bottom-2 right-2 rounded bg-black bg-opacity-50 px-1 text-xs text-white">
+                      <div className="img-overlay-tag bottom-2 right-2 px-1 text-xs">
                         {t("APP.MODEL_SELECTION.AFTER")}
                       </div>
                       <Button
@@ -109,7 +103,8 @@ const SelectModelDialog = () => {
                           {t("APP.MODEL_SELECTION.ZOOM")}
                         </span>
                       </Button>
-                    </div>
+                      </div>
+                    )}
                   </button>
                 );
               })}
@@ -150,7 +145,7 @@ const SelectModelDialog = () => {
                   alt={`Zoomed in Image - Before`}
                   className="h-full w-full object-contain"
                 />
-                <div className="absolute bottom-4 left-4 rounded bg-black bg-opacity-50 px-2 py-1 text-sm text-white">
+                <div className="img-overlay-tag bottom-4 left-4 px-2 py-1 text-sm">
                   Before
                 </div>
               </div>
@@ -160,7 +155,7 @@ const SelectModelDialog = () => {
                   alt={`Zoomed in Image - After`}
                   className="h-full w-full object-contain"
                 />
-                <div className="absolute bottom-4 right-4 rounded bg-black bg-opacity-50 px-2 py-1 text-sm text-white">
+                <div className="img-overlay-tag bottom-4 right-4 px-2 py-1 text-sm">
                   After
                 </div>
               </div>

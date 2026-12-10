@@ -2,6 +2,7 @@ import { newsAtom, showNewsModalAtom } from "@/atoms/news-atom";
 import { translationAtom } from "@/atoms/translations-atom";
 import { useAtomValue, useSetAtom } from "jotai";
 import React from "react";
+import { SUPPORT_GROUP_URL } from "@common/support-config";
 
 function Footer() {
   const setShowNewsModal = useSetAtom(showNewsModalAtom);
@@ -20,22 +21,14 @@ function Footer() {
       )}
       <p>
         {t("FOOTER.COPYRIGHT")} {new Date().getFullYear()} -{" "}
-        <a
-          className="font-bold"
-          href="https://github.com/upscayl/upscayl"
-          target="_blank"
-        >
+        <a className="link link-primary font-bold" href={SUPPORT_GROUP_URL} target="_blank">
           {t("TITLE")}
         </a>
       </p>
+      <p>基于 Upscayl（AGPL-3.0）二次开发</p>
       <p>
-        {t("FOOTER.TITLE")}
-        <a
-          href="https://github.com/upscayl"
-          className="font-bold"
-          target="_blank"
-        >
-          {t("FOOTER.LINK_TITLE")}
+        <a className="link link-primary" href={SUPPORT_GROUP_URL} target="_blank">
+          使用问题与问题反馈
         </a>
       </p>
     </div>

@@ -79,13 +79,6 @@ export const tileSizeAtom = atomWithStorage<number | null>("tileSize", null);
 // CLIENT SIDE ONLY
 export const showSidebarAtom = atomWithStorage("showSidebar", true);
 
-export const autoUpdateAtom = atomWithStorage("autoUpdate", true);
-
-export const enableContributionAtom = atomWithStorage(
-  "enableContribution",
-  true,
-);
-
 export const userStatsAtom = atomWithStorage("userStats", {
   totalUpscayls: 0,
   doubleUpscayls: 0,
@@ -100,3 +93,18 @@ export const copyMetadataAtom = atomWithStorage<boolean>(
   "copyMetadata",
   false,
 );
+
+// APP TAB: 0=图昇(图片) 1=视频 2=设置
+export const appTabAtom = atom(0);
+
+// 视频处理：当前选中的视频路径
+export const videoPathAtom = atom("");
+
+// 视频处理模式：complete=完整处理（默认）/ live=实时预览（边处理边看增强帧）
+export const videoModeAtom = atomWithStorage<"complete" | "live">(
+  "videoMode",
+  "complete",
+);
+
+// 视频处理：增强完成后的输出视频路径（照抄 upscaledImagePath 机制）
+export const upscaledVideoPathAtom = atom("");

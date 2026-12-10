@@ -108,12 +108,26 @@ function UpscaylSteps({
     return newDimensions;
   }, [dimensions.width, dimensions.height, doubleUpscayl, scale]);
 
+  // 步骤卡片通用规格：统一内边距/描边/圆角，编号徽章建立层次
+  const stepCard =
+    "animate-step-in rounded-btn border border-base-300 bg-base-100 p-4 flex flex-col gap-3";
+  const stepBadge =
+    "flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-primary-content";
+  const stepTitle = "text-sm font-semibold leading-none";
+
   return (
     <div
-      className={`animate-step-in animate flex h-screen flex-col gap-7 overflow-y-auto overflow-x-hidden p-5`}
+      className={`animate-step-in animate flex h-screen flex-col gap-3 overflow-y-auto overflow-x-hidden p-4`}
     >
       {/* BATCH OPTION */}
-      <div className="flex flex-row items-center gap-2">
+      <div className="animate-step-in flex items-center justify-between rounded-btn border border-base-300 bg-base-100 px-4 py-2.5">
+        <p
+          className="inline-block cursor-help text-sm font-medium"
+          data-tooltip-id="tooltip"
+          data-tooltip-content={t("APP.BATCH_MODE.DESCRIPTION")}
+        >
+          {t("APP.BATCH_MODE.TITLE")}
+        </p>
         <input
           type="checkbox"
           className="toggle"
@@ -126,20 +140,16 @@ function UpscaylSteps({
             setBatchMode((oldValue) => !oldValue);
           }}
         ></input>
-        <p
-          className="mr-1 inline-block cursor-help text-sm"
-          data-tooltip-id="tooltip"
-          data-tooltip-content={t("APP.BATCH_MODE.DESCRIPTION")}
-        >
-          {t("APP.BATCH_MODE.TITLE")}
-        </p>
       </div>
 
       {/* STEP 1 */}
-      <div className="animate-step-in">
-        <p className="step-heading">{t("APP.FILE_SELECTION.TITLE")}</p>
+      <div className={stepCard}>
+        <div className="flex items-center gap-2">
+          <span className={stepBadge}>1</span>
+          <p className={stepTitle}>{t("APP.FILE_SELECTION.TITLE")}</p>
+        </div>
         <button
-          className="btn btn-primary"
+          className="btn btn-outline w-full"
           onClick={!batchMode ? selectImageHandler : selectFolderHandler}
           data-tooltip-id="tooltip"
           data-tooltip-content={imagePath}
@@ -151,19 +161,19 @@ function UpscaylSteps({
       </div>
 
       {/* STEP 2 */}
-      <div className="animate-step-in group flex flex-col gap-4">
-        <div>
-          <p className="step-heading">{t("APP.MODEL_SELECTION.TITLE")}</p>
-          <p className="mb-2 text-sm">{t("APP.MODEL_SELECTION.DESCRIPTION")}</p>
-
-          <SelectModelDialog />
+      <div className={stepCard}>
+        <div className="flex items-center gap-2">
+          <span className={stepBadge}>2</span>
+          <p className={stepTitle}>{t("APP.MODEL_SELECTION.TITLE")}</p>
         </div>
 
+        <SelectModelDialog />
+
         {!batchMode && (
-          <div className="flex items-center gap-1">
+          <div className="flex items-center gap-1.5">
             <input
               type="checkbox"
-              className="checkbox"
+              className="checkbox checkbox-sm"
               checked={doubleUpscayl}
               onChange={(e) => {
                 if (e.target.checked) {
@@ -195,40 +205,35 @@ function UpscaylSteps({
       </div>
 
       {/* STEP 3 */}
-      <div className="animate-step-in">
-        <div className="flex flex-col pb-2">
-          <div className="step-heading flex items-center gap-2">
-            <span className="leading-none">
-              {t("APP.OUTPUT_PATH_SELECTION.TITLE")}
-            </span>
-            {FEATURE_FLAGS.APP_STORE_BUILD && (
-              <button
-                className="badge badge-outline badge-sm cursor-pointer"
-                onClick={() =>
-                  alert(t("APP.OUTPUT_PATH_SELECTION.MAC_APP_STORE_ALERT"))
-                }
-              >
-                ?
-              </button>
-            )}
-          </div>
-          {!outputPath && FEATURE_FLAGS.APP_STORE_BUILD && (
-            <div className="text-xs">
-              <span className="rounded-btn bg-base-200 px-2 font-medium uppercase text-base-content/50">
-                {t("APP.OUTPUT_PATH_SELECTION.NOT_SELECTED")}
-              </span>
-            </div>
+      <div className={stepCard}>
+        <div className="flex items-center gap-2">
+          <span className={stepBadge}>3</span>
+          <p className={stepTitle}>{t("APP.OUTPUT_PATH_SELECTION.TITLE")}</p>
+          {FEATURE_FLAGS.APP_STORE_BUILD && (
+            <button
+              className="badge badge-outline badge-sm cursor-pointer"
+              onClick={() =>
+                alert(t("APP.OUTPUT_PATH_SELECTION.MAC_APP_STORE_ALERT"))
+              }
+            >
+              ?
+            </button>
           )}
         </div>
+        {!outputPath && FEATURE_FLAGS.APP_STORE_BUILD && (
+          <span className="rounded-btn bg-base-200 px-2 py-1 text-xs font-medium uppercase text-base-content/50">
+            {t("APP.OUTPUT_PATH_SELECTION.NOT_SELECTED")}
+          </span>
+        )}
         {!batchMode && !FEATURE_FLAGS.APP_STORE_BUILD && (
-          <p className="mb-2 text-sm">
+          <p className="text-xs text-base-content/60">
             {!batchMode
               ? t("APP.OUTPUT_PATH_SELECTION.DEFAULT_IMG_PATH")
               : t("APP.OUTPUT_PATH_SELECTION.DEFAULT_FOLDER_PATH")}
           </p>
         )}
         <button
-          className="btn btn-primary"
+          className="btn btn-outline w-full"
           data-tooltip-content={outputPath}
           data-tooltip-id="tooltip"
           onClick={outputHandler}
@@ -238,22 +243,25 @@ function UpscaylSteps({
       </div>
 
       {/* STEP 4 */}
-      <div className="animate-step-in">
-        <p className="step-heading">{t("APP.SCALE_SELECTION.TITLE")}</p>
+      <div className={stepCard}>
+        <div className="flex items-center gap-2">
+          <span className={stepBadge}>4</span>
+          <p className={stepTitle}>{t("APP.SCALE_SELECTION.TITLE")}</p>
+        </div>
         {dimensions.width && dimensions.height && (
-          <p className="mb-2 text-sm">
+          <p className="text-xs text-base-content/60">
             {t("APP.SCALE_SELECTION.FROM_TITLE")}
-            <span className="font-bold">
+            <span className="font-bold text-base-content">
               {dimensions.width}x{dimensions.height}
             </span>
             {t("APP.SCALE_SELECTION.TO_TITLE")}
-            <span className="font-bold">
+            <span className="font-bold text-base-content">
               {upscaylResolution.width}x{upscaylResolution.height}
             </span>
           </p>
         )}
         <button
-          className="btn btn-secondary"
+          className="btn btn-primary w-full"
           onClick={
             progress.length > 0 || !outputPath
               ? () =>
