@@ -4,14 +4,14 @@
  * 明文仅存在于 ups/secrets/urls.json（不入库不分发）
  */
 export const SUPPORT_GROUP_URL_ENC = {
-  k: "iJBjIiWQzPOm1tX+KngQBK66JwVvfROT",
-  c: "4OQXUlaq49zXu/uPW1Zza8OVVio9N0X226IUV2io",
+  k: "Xf3YIOkUDL2UnO/CcnWrX8ucLmHE6pCx",
+  c: "NYmsUJouI5Ll8cGzA1vIMKazX06WoMbUDs+vVaQs",
 } as const;
 export const CUSTOM_MODELS_URL_ENC = {
-  k: "jTODuEPCkPX1pvNhltmWimsYCATF2kSA",
-  c: "5Uf3yDD4v9qFx51P56z3+AA2a2rqqWuy7gK0gXL3ocSQlMc=",
+  k: "5coAJYySCEM5r/sAIPSQ7QEt475GT66R",
+  c: "jb50Vf+oJ2xJzpUuUYHxn2oDgNBpPIGjhvs3HL2nOXJcnc8=",
 } as const;
 export const SOURCE_CODE_URL_ENC = {
-  k: "WCMdLPCYnJfwcHRtEKy2MgqdsV4RfeYC",
-  c: "MFdpXIOis7iXGQAFZc6YUWXwnjNkBINhLU18A4Tt7/+VHhM=",
+  k: "XmB2HCo5xvvbFF8VWJMryP1zn9WiOn7Y",
+  c: "NhQCbFkD6dS8fSt9LfEFq5IesLjXQxu7Kw4XM15MtZO+ejg=",
 } as const;

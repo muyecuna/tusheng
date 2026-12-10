@@ -1,12 +1,12 @@
 {
-  "name": "upscayl",
+  "name": "tusheng",
   "private": true,
   "version": "2.15.0",
   "productName": "图昇",
   "author": {
     "name": "拾光"
   },
-  "homepage": "https://github.com/TGS963/upscayl",
+  "homepage": "https://github.com/muyecuna/tusheng",
   "contributors": [
     {
       "name": "Nayam Amarshe",
@@ -180,7 +180,7 @@
       "icon": "resources/icons/"
     },
     "win": {
-      "publisherName": "Upscayl Team",
+      "publisherName": "拾光",
       "target": [
         "nsis",
         "zip"
@@ -199,8 +199,8 @@
     ],
     "publish": {
       "provider": "github",
-      "owner": "upscayl",
-      "repo": "upscayl"
+      "owner": "muyecuna",
+      "repo": "tusheng"
     }
   },
   "devDependencies": {

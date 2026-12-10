@@ -1,5 +1,5 @@
 {
-  "appId": "org.upscayl.Upscayl",
+  "appId": "com.tusheng.tusheng",
   "afterSign": "./notarize.js",
   "asar": true,
   "artifactName": "${name}-${version}-${os}.${ext}",
